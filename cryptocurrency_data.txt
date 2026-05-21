@@ -1,0 +1,1003 @@
+Rank | Name | Price | 1h% | 24h% | 7d% | Market Cap
+--------------------------------------------------------------------------------
+ |  | CoinMarketCap 20 Index DTFCMC20Buy | $155.08 | 0.11% | 0.90% | 2.75%
+ | 1 | BitcoinBTCBuy | $77,254.35 | 0.37% | 0.67% | 2.33%
+ | 2 | EthereumETHBuy | $2,133.78 | 0.17% | 0.83% | 5.18%
+ | 3 | TetherUSDTBuy | $0.9990 | 0.00% | 0.01% | 0.04%
+ | 4 | BNBBNBBuy | $647.35 | 0.37% | 1.26% | 3.21%
+ | 5 | XRPXRPBuy | $1.37 | 0.47% | 0.26% | 3.43%
+ | 6 | USDCUSDCBuy | $0.9997 | 0.00% | 0.00% | 0.01%
+ | 7 | SolanaSOLBuy | $86.20 | 0.26% | 1.81% | 5.22%
+ | 8 | TRONTRXBuy | $0.3583 | 0.10% | 0.88% | 2.36%
+ | 9 | DogecoinDOGEBuy | $0.1043 | 0.59% | 0.46% | 6.57%
+ | 10 | HyperliquidHYPEBuy | $51.37 | 0.01% | 7.17% | 31.31%
+ | 11 | ZcashZECBuy | $630.54 | 0.37% | 11.02% | 17.40%
+ | 12 | UNUS SED LEOLEOBuy | $10.04 | 0.04% | 0.81% | 0.27%
+ | 13 | CardanoADABuy | $0.2485 | 0.90% | 0.05% | 5.98%
+ | 14 | Bitcoin CashBCHBuy | $369.06 | 0.18% | 0.54% | 14.88%
+ | 15 | MoneroXMRBuy | $394.05 | 0.39% | 0.06% | 2.21%
+ | 16 | ChainlinkLINKBuy | $9.57 | 0.32% | 0.71% | 5.91%
+ | 17 | CantonCCBuy | $0.1516 | 0.77% | 2.44% | 0.86%
+ | 18 | ToncoinTONBuy | $2.03 | 1.78% | 1.19% | 4.10%
+ | 19 | DaiDAIBuy | $0.9996 | 0.01% | 0.01% | 0.01%
+ | 20 | StellarXLMBuy | $0.1432 | 0.87% | 1.20% | 9.86%
+ | 21 | World Liberty Financial USDUSD1Buy | $0.9997 | 0.02% | 0.01% | 0.08%
+ | 22 | Ethena USDeUSDeBuy | $0.9995 | 0.00% | 0.01% | 0.01%
+ | 23 | MemeCoreMBuy | $3.34 | 1.44% | 2.97% | 3.01%
+ | 24 | SuiSUIBuy | $1.06 | 1.03% | 0.37% | 11.86%
+ | 25 | LitecoinLTCBuy | $54.03 | 0.44% | 0.32% | 4.95%
+ | 26 | AvalancheAVAXBuy | $9.28 | 0.54% | 1.84% | 4.69%
+ | 27 | HederaHBARBuy | $0.08891 | 0.61% | 0.44% | 3.68%
+ | 28 | PayPal USDPYUSDBuy | $0.9996 | 0.00% | 0.00% | 0.00%
+ | 29 | Shiba InuSHIBBuy | $0.055788 | 0.37% | 1.43% | 7.78%
+ | 30 | CronosCROBuy | $0.06894 | 0.68% | 0.54% | 8.50%
+ | 31 | BittensorTAOBuy | $269.54 | 0.73% | 4.49% | 8.14%
+ | 32 | Global DollarUSDGBuy | $0.9997 | 0.01% | 0.01% | 0.02%
+ | 33 | Tether GoldXAUtBuy | $4,518.29 | 0.14% | 0.25% | 3.80%
+ | 34 | UniswapUNIBuy | $3.59 | 0.51% | 3.94% | 1.17%
+ | 35 | NEAR ProtocolNEARBuy | $1.67 | 2.03% | 2.15% | 6.24%
+ | 36 | PAX GoldPAXGBuy | $4,520.08 | 0.14% | 0.26% | 3.74%
+ | 37 | PolkadotDOTBuy | $1.24 | 0.55% | 1.12% | 7.22%
+ | 38 | MantleMNTBuy | $0.6327 | 0.39% | 1.13% | 2.96%
+ | 39 | World Liberty FinancialWLFIBuy | $0.06364 | 0.70% | 6.09% | 4.72%
+ | 40 | OndoONDOBuy | $0.3983 | 0.84% | 7.16% | 3.24%
+ | 41 | Ripple USDRLUSDBuy | $0.9998 | 0.00% | 0.01% | 0.01%
+ | 42 | AsterASTERBuy | $0.6733 | 0.86% | 3.42% | 0.48%
+ | 43 | OKBOKBBuy | $80.68 | 0.45% | 1.46% | 4.37%
+ | 44 | SkySKYBuy | $0.07002 | 0.05% | 2.19% | 6.74%
+ | 45 | PiPIBuy | $0.1517 | 0.22% | 1.51% | 11.02%
+ | 46 | PepePEPEBuy | $0.053702 | 0.56% | 1.53% | 8.52%
+ | 47 | USDDUSDDBuy | $0.9989 | 0.01% | 0.09% | 0.06%
+ | 48 | Ethereum ClassicETCBuy | $9.07 | 0.28% | 1.72% | 1.57%
+ | 49 | Internet ComputerICPBuy | $2.57 | 1.42% | 3.21% | 16.40%
+ | 50 | Bitget TokenBGBBuy | $2.00 | 0.14% | 0.02% | 2.23%
+ | 51 | AaveAAVEBuy | $88.55 | 0.46% | 0.05% | 7.18%
+ | 52 | DeXeDEXEBuy | $13.95 | 0.49% | 0.66% | 7.40%
+ | 53 | KuCoin TokenKCSBuy | $7.98 | 0.33% | 0.90% | 3.52%
+ | 54 | United StablesUBuy | $0.9995 | 0.02% | 0.06% | 0.03%
+ | 55 | AlgorandALGOBuy | $0.1163 | 0.15% | 5.18% | 1.04%
+ | 56 | CosmosATOMBuy | $2.01 | 0.16% | 2.28% | 1.98%
+ | 57 | RenderRENDERBuy | $1.93 | 1.22% | 6.53% | 4.80%
+ | 58 | Polygon (prev. MATIC)POLBuy | $0.09094 | 0.18% | 1.61% | 6.52%
+ | 59 | EthenaENABuy | $0.1065 | 0.94% | 2.70% | 8.58%
+ | 60 | KaspaKASBuy | $0.03484 | 0.32% | 1.69% | 6.58%
+ | 61 | MorphoMORPHOBuy | $1.82 | 1.67% | 3.33% | 9.10%
+ | 62 | QuantQNTBuy | $74.04 | 0.24% | 0.08% | 3.31%
+ | 63 | WorldcoinWLDBuy | $0.2526 | 1.48% | 5.23% | 2.26%
+ | 64 | Venice TokenVVVBuy | $17.79 | 0.08% | 15.31% | 22.48%
+ | 65 | JUSTJSTBuy | $0.09387 | 0.15% | 2.74% | 3.02%
+ | 66 | StableSTABLEBuy | $0.03472 | 2.69% | 1.04% | 12.70%
+ | 67 | GateTokenGTBuy | $7.04 | 0.64% | 0.19% | 2.60%
+ | 68 | AptosAPTBuy | $0.9549 | 0.46% | 1.76% | 8.64%
+ | 69 | FilecoinFILBuy | $0.9685 | 0.52% | 2.67% | 7.86%
+ | 70 | HumanityHBuy | $0.2705 | 1.67% | 2.50% | 11.87%
+ | 71 | FlareFLRBuy | $0.008348 | 0.02% | 0.62% | 3.30%
+ | 72 | XDC NetworkXDCBuy | $0.03490 | 0.52% | 6.36% | 10.33%
+ | 73 | JupiterJUPBuy | $0.2127 | 0.43% | 9.11% | 4.48%
+ | 74 | ArbitrumARBBuy | $0.1121 | 1.09% | 2.55% | 15.45%
+ | 75 | Pump.funPUMPBuy | $0.001766 | 0.10% | 4.70% | 6.14%
+ | 76 | DashDASHBuy | $47.90 | 0.29% | 12.89% | 9.33%
+ | 77 | Pudgy PenguinsPENGUBuy | $0.009213 | 0.85% | 8.30% | 2.21%
+ | 78 | VeChainVETBuy | $0.006667 | 0.18% | 0.32% | 8.95%
+ | 79 | NexoNEXOBuy | $0.8812 | 0.70% | 0.60% | 2.26%
+ | 80 | BonkBONKBuy | $0.056054 | 0.38% | 2.25% | 10.91%
+ | 81 | InjectiveINJBuy | $5.03 | 2.32% | 0.65% | 7.43%
+ | 82 | MidnightNIGHTBuy | $0.03027 | 0.70% | 3.78% | 6.12%
+ | 83 | TrueUSDTUSDBuy | $0.9988 | 0.00% | 0.00% | 0.05%
+ | 84 | OFFICIAL TRUMPTRUMPBuy | $2.04 | 0.27% | 0.57% | 13.79%
+ | 85 | Virtuals ProtocolVIRTUALBuy | $0.7276 | 0.64% | 2.61% | 6.29%
+ | 86 | PancakeSwapCAKEBuy | $1.45 | 1.16% | 4.75% | 4.09%
+ | 87 | ChilizCHZBuy | $0.04565 | 1.15% | 3.29% | 6.84%
+ | 88 | edgeXEDGEBuy | $1.32 | 1.36% | 2.36% | 0.25%
+ | 89 | StacksSTXBuy | $0.2445 | 0.52% | 5.15% | 10.76%
+ | 90 | EURCEURCBuy | $1.16 | 0.02% | 0.20% | 0.72%
+ | 91 | LayerZeroZROBuy | $1.33 | 1.07% | 0.95% | 5.93%
+ | 92 | SeiSEIBuy | $0.06135 | 0.27% | 1.81% | 8.15%
+ | 93 | Artificial Superintelligence AllianceFETBuy | $0.1921 | 0.85% | 0.42% | 10.85%
+ | 94 | Terra ClassicLUNCBuy | $0.00007707 | 0.47% | 1.61% | 10.30%
+ | 95 | 币安人生币安人生Buy | $0.4270 | 1.53% | 1.75% | 8.89%
+ | 96 | KiteKITEBuy | $0.2322 | 0.51% | 1.79% | 11.47%
+ | 97 | Aerodrome FinanceAEROBuy | $0.4150 | 1.00% | 2.41% | 12.64%
+ | 98 | Sun [New]SUNBuy | $0.01997 | 0.12% | 1.57% | 0.14%
+ | 99 | sirenSIRENBuy | $0.5198 | 0.71% | 0.46% | 56.64%
+ | 100 | BUILDonBBuy | $0.3748 | 2.67% | 8.69% | 45.35%
+ | 101 | First Digital USDFDUSDBuy | $0.9979 | 0.00% | 0.00% | 0.03%
+ | 102 | CelestiaTIABuy | $0.4047 | 0.39% | 3.19% | 13.93%
+ | 103 | TezosXTZBuy | $0.3420 | 0.36% | 1.96% | 8.55%
+ | 104 | Curve DAO TokenCRVBuy | $0.2379 | 0.10% | 2.36% | 11.37%
+ | 105 | SPX6900SPXBuy | $0.3771 | 1.16% | 3.76% | 10.65%
+ | 106 | ImmutableIMXBuy | $0.1711 | 0.50% | 3.89% | 8.31%
+ | 107 | DoubleZero2ZBuy | $0.09822 | 0.88% | 10.10% | 3.60%
+ | 108 | ether.fiETHFIBuy | $0.3844 | 0.10% | 2.84% | 13.47%
+ | 109 | Pyth NetworkPYTHBuy | $0.04130 | 1.07% | 4.50% | 19.96%
+ | 110 | SKYAISKYAIBuy | $0.3232 | 1.13% | 17.01% | 31.50%
+ | 111 | KaiaKAIABuy | $0.05114 | 0.35% | 3.64% | 9.22%
+ | 112 | BitTorrent [New]BTTBuy | $0.063224 | 0.06% | 0.33% | 1.35%
+ | 113 | PendlePENDLEBuy | $1.85 | 2.11% | 3.98% | 8.76%
+ | 114 | MonadMONBuy | $0.02659 | 0.42% | 0.86% | 8.89%
+ | 115 | GnosisGNOBuy | $118.98 | 0.55% | 0.80% | 5.79%
+ | 116 | NexusNEXBuy | $0.055195 | 30.77% | 19.37% | 19.37%
+ | 117 | LighterLITBuy | $1.23 | 0.38% | 24.93% | 38.36%
+ | 118 | ConfluxCFXBuy | $0.05922 | 1.20% | 2.94% | 12.37%
+ | 119 | Lido DAOLDOBuy | $0.3601 | 0.19% | 1.92% | 8.05%
+ | 120 | Bitcoin SVBSVBuy | $15.04 | 0.19% | 1.87% | 7.86%
+ | 121 | Zebec NetworkZBCNBuy | $0.002974 | 0.65% | 0.42% | 12.59%
+ | 122 | DecredDCRBuy | $17.05 | 1.47% | 2.18% | 9.13%
+ | 123 | TelcoinTELBuy | $0.003089 | 0.85% | 7.68% | 13.51%
+ | 124 | FLOKIFLOKIBuy | $0.00003036 | 0.19% | 1.94% | 11.33%
+ | 125 | AINFTNFTBuy | $0.062836 | 0.03% | 0.67% | 6.42%
+ | 126 | JasmyCoinJASMYBuy | $0.005627 | 0.49% | 1.41% | 14.64%
+ | 127 | OptimismOPBuy | $0.1289 | 0.00% | 1.33% | 12.04%
+ | 128 | The GraphGRTBuy | $0.02519 | 0.21% | 1.88% | 8.36%
+ | 129 | StarknetSTRKBuy | $0.04289 | 1.32% | 6.54% | 9.59%
+ | 130 | Ethereum Name ServiceENSBuy | $6.29 | 0.13% | 1.33% | 7.82%
+ | 131 | Maple FinanceSYRUPBuy | $0.2120 | 0.06% | 1.22% | 8.86%
+ | 132 | IOTAIOTABuy | $0.05637 | 0.21% | 1.40% | 8.36%
+ | 133 | Akash NetworkAKTBuy | $0.7998 | 0.94% | 1.54% | 4.80%
+ | 134 | CompoundCOMPBuy | $22.88 | 0.01% | 2.68% | 0.09%
+ | 135 | ETHGasGWEIBuy | $0.1299 | 2.06% | 0.45% | 2.33%
+ | 136 | JitoJTOBuy | $0.4829 | 3.18% | 17.64% | 0.61%
+ | 137 | OriginTrailTRACBuy | $0.4242 | 1.67% | 16.91% | 25.69%
+ | 138 | The SandboxSANDBuy | $0.07220 | 0.15% | 2.77% | 6.45%
+ | 139 | Axie InfinityAXSBuy | $1.21 | 0.42% | 3.64% | 5.01%
+ | 140 | Falcon FinanceFFBuy | $0.08816 | 0.57% | 0.20% | 1.66%
+ | 141 | RaydiumRAYBuy | $0.7652 | 0.59% | 8.60% | 1.74%
+ | 142 | NeoNEOBuy | $2.90 | 0.13% | 1.88% | 8.21%
+ | 143 | Theta NetworkTHETABuy | $0.2016 | 0.20% | 0.08% | 11.57%
+ | 144 | Trust Wallet TokenTWTBuy | $0.4623 | 0.20% | 0.56% | 10.00%
+ | 145 | dogwifhatWIFBuy | $0.1959 | 0.31% | 3.35% | 9.90%
+ | 146 | PieversePIEVERSEBuy | $0.7398 | 0.07% | 5.00% | 16.14%
+ | 147 | FartcoinFARTCOINBuy | $0.1896 | 0.04% | 3.86% | 13.13%
+ | 148 | OnyxcoinXCNBuy | $0.004802 | 0.22% | 0.65% | 4.05%
+ | 149 | DecentralandMANABuy | $0.08926 | 0.01% | 1.15% | 6.92%
+ | 150 | DeepBook ProtocolDEEPBuy | $0.03330 | 0.38% | 2.08% | 7.84%
+ | 151 | StoryIPBuy | $0.4835 | 0.20% | 1.10% | 10.75%
+ | 152 | VisionVSNBuy | $0.04690 | 0.74% | 0.95% | 2.23%
+ | 153 | Convex FinanceCVXBuy | $1.71 | 0.15% | 0.35% | 8.07%
+ | 154 | CentrifugeCFGBuy | $0.2854 | 1.19% | 2.18% | 2.44%
+ | 155 | GalaGALABuy | $0.003424 | 0.06% | 2.07% | 6.77%
+ | 156 | MX TokenMXBuy | $1.76 | 0.01% | 0.27% | 1.37%
+ | 157 | WalrusWALBuy | $0.06801 | 0.00% | 0.98% | 18.55%
+ | 158 | AudieraBEATBuy | $0.5855 | 0.82% | 0.90% | 7.83%
+ | 159 | THORChainRUNEBuy | $0.4402 | 0.74% | 0.94% | 24.27%
+ | 160 | PlasmaXPLBuy | $0.08600 | 0.80% | 5.22% | 8.86%
+ | 161 | HeliumHNTBuy | $0.8156 | 0.23% | 1.22% | 8.70%
+ | 162 | ZKsyncZKBuy | $0.01537 | 0.22% | 2.59% | 14.09%
+ | 163 | RaveDAORAVEBuy | $0.5946 | 0.18% | 0.01% | 7.78%
+ | 164 | Basic Attention TokenBATBuy | $0.09912 | 0.18% | 1.01% | 5.31%
+ | 165 | ArweaveARBuy | $2.22 | 0.07% | 5.67% | 3.64%
+ | 166 | ApeCoinAPEBuy | $0.1458 | 0.00% | 3.84% | 1.95%
+ | 167 | eCashXECBuy | $0.057273 | 0.38% | 0.41% | 7.62%
+ | 168 | Genius TerminalGENIUSBuy | $0.4331 | 0.83% | 2.26% | 19.31%
+ | 169 | EigenCloudEIGENBuy | $0.1941 | 1.18% | 3.79% | 9.01%
+ | 170 | SafePalSFPBuy | $0.2779 | 0.45% | 1.30% | 10.87%
+ | 171 | ABABBuy | $0.001405 | 0.12% | 0.14% | 3.92%
+ | 172 | GolemGLMBuy | $0.1365 | 1.31% | 4.55% | 4.53%
+ | 173 | VaultaABuy | $0.08130 | 0.31% | 0.86% | 10.89%
+ | 174 | 1inch1INCHBuy | $0.09267 | 0.08% | 1.63% | 4.59%
+ | 175 | WEMIXWEMIXBuy | $0.2800 | 0.82% | 0.39% | 2.20%
+ | 176 | SonicSBuy | $0.04455 | 0.16% | 1.48% | 8.66%
+ | 177 | dYdXDYDXBuy | $0.1525 | 0.06% | 9.25% | 0.76%
+ | 178 | FluidFLUIDBuy | $1.63 | 0.07% | 4.85% | 0.70%
+ | 179 | Sahara AISAHARABuy | $0.03815 | 3.32% | 4.20% | 16.31%
+ | 180 | Banana For ScaleBANANAS31Buy | $0.01242 | 1.75% | 25.54% | 10.77%
+ | 181 | AethirATHBuy | $0.006152 | 0.39% | 5.33% | 8.03%
+ | 182 | RiverRIVERBuy | $6.19 | 0.24% | 1.00% | 6.93%
+ | 183 | MultiversXEGLDBuy | $3.94 | 0.28% | 1.49% | 11.20%
+ | 184 | TaggerTAGBuy | $0.001084 | 0.88% | 2.26% | 19.54%
+ | 185 | SentientSENTBuy | $0.01623 | 0.22% | 1.11% | 0.56%
+ | 186 | HorizenZENBuy | $6.45 | 1.19% | 7.31% | 2.07%
+ | 187 | Reserve RightsRSRBuy | $0.001782 | 0.24% | 1.19% | 8.05%
+ | 188 | KAITOKAITOBuy | $0.4596 | 0.06% | 1.59% | 0.36%
+ | 189 | Cheems (cheems.pet)CHEEMSBuy | $0.065879 | 0.31% | 1.37% | 4.14%
+ | 190 | Stargate FinanceSTGBuy | $0.1658 | 1.15% | 0.78% | 26.25%
+ | 191 | SynthetixSNXBuy | $0.3181 | 0.05% | 3.67% | 3.40%
+ | 192 | FTX TokenFTTBuy | $0.3271 | 0.11% | 0.45% | 7.84%
+ | 193 | USD.AICHIPBuy | $0.05246 | 0.59% | 9.03% | 13.83%
+ | 194 | BerachainBERABuy | $0.3979 | 4.50% | 3.64% | 1.60%
+ | 195 | 0G0GBuy | $0.4863 | 0.05% | 0.66% | 11.29%
+ | 196 | GasGASBuy | $1.56 | 0.39% | 0.62% | 6.49%
+ | 197 | LivepeerLPTBuy | $2.04 | 0.17% | 1.04% | 7.31%
+ | 198 | SafeSAFEBuy | $0.1369 | 0.80% | 0.22% | 7.97%
+ | 199 | AWEAWEBuy | $0.05187 | 1.27% | 1.42% | 4.86%
+ | 200 | CoW ProtocolCOWBuy | $0.1692 | 0.62% | 3.31% | 9.16%
+ | 201 | RainRAINBuy | $0.007480 | 0.38% | 2.23% | 0.33%
+ | 202 | BOBOBOBOBuy | $0.00005027 | 15.18% | 502.59% | 50712.68%
+ | 203 | Ondo US Dollar YieldUSDYBuy | $1.13 | 0.05% | 0.31% | 0.30%
+ | 204 | HTXHTXBuy | $0.051995 | 0.15% | 1.71% | 1.63%
+ | 205 | Falcon USDUSDfBuy | $0.9977 | 0.06% | 0.02% | 0.05%
+ | 206 | LABLABBuy | $4.26 | 4.32% | 3.78% | 29.17%
+ | 207 | c8ntinuumCTMBuy | $0.2110 | 1.12% | 1.57% | 2.15%
+ | 208 | Jupiter Perps LPJLPBuy | $3.91 | 0.20% | 1.23% | 2.80%
+ | 209 | BeldexBDXBuy | $0.07864 | 0.37% | 0.13% | 1.64%
+ | 210 | GHOGHOBuy | $0.9989 | 0.00% | 0.01% | 0.06%
+ | 211 | Usual USDUSD0Buy | $0.9983 | 0.00% | 0.03% | 0.03%
+ | 212 | USDaiUSDAIBuy | $0.9996 | 0.00% | 0.03% | 0.01%
+ | 213 | Solstice USXUSXBuy | $0.9995 | 0.02% | 0.01% | 0.04%
+ | 214 | USDGOUSDGOBuy | $0.9996 | 0.00% | 0.01% | 0.02%
+ | 215 | YooldoESPORTSBuy | $0.7045 | 2.38% | 6.06% | 24.68%
+ | 216 | DuckyDUCKYBuy | $0.0007717 | 0.28% | 0.76% | 2.38%
+ | 217 | UnibaseUBBuy | $0.1158 | 3.99% | 7.63% | 41.76%
+ | 218 | Legacy Frax DollarFRAXBuy | $0.9927 | 0.12% | 0.01% | 0.04%
+ | 219 | Ape and PepeAPEPEBuy | $0.051143 | 0.20% | 0.25% | 10.58%
+ | 220 | Billions NetworkBILLBuy | $0.09651 | 1.37% | 15.15% | 45.07%
+ | 221 | Block StreetBSBBuy | $1.03 | 16.60% | 21.20% | 139.85%
+ | 222 | Circle tokenized stock (xStock)CRCLXBuy | $112.28 | 0.38% | 0.64% | 12.37%
+ | 223 | WeFiWFIBuy | $2.08 | 0.25% | 0.15% | 0.50%
+ | 224 | SwissBorgBORGBuy | $0.1761 | 0.36% | 0.45% | 6.02%
+ | 225 | XphereXPBuy | $0.06162 | 2.69% | 19.98% | 205.90%
+ | 226 | ZanoZANOBuy | $10.93 | 0.35% | 2.71% | 3.34%
+ | 227 | Circle Internet Group Tokenized Stock (Ondo)CRCLonBuy | $112.20 | 0.26% | 0.85% | 11.98%
+ | 228 | SUPERFORTUNEGUABuy | $1.25 | 2.85% | 19.42% | 0.30%
+ | 229 | USATUSATBuy | $0.9988 | 0.02% | 0.02% | 0.01%
+ | 230 | Undeads GamesUDSBuy | $1.50 | 0.19% | 0.45% | 2.01%
+ | 231 | GUSDGUSDBuy | $0.9981 | 0.04% | 0.01% | 0.01%
+ | 232 | Solstice eUSXEUSXBuy | $1.03 | 0.01% | 0.03% | 0.02%
+ | 233 | UltimaULTIMABuy | $2,758.38 | 0.15% | 0.97% | 6.90%
+ | 234 | AUSDAUSDBuy | $0.9996 | 0.01% | 0.01% | 0.01%
+ | 235 | Frax USDFRXUSDBuy | $0.9997 | 0.01% | 0.04% | 0.03%
+ | 236 | AileyALEBuy | $0.2640 | 0.04% | 0.06% | 0.46%
+ | 237 | ShuffleSHFLBuy | $0.2949 | 0.80% | 0.50% | 1.49%
+ | 238 | EUR CoinVertibleEURCVBuy | $1.16 | 0.11% | 0.07% | 0.77%
+ | 239 | Strategy PP Variable tokenized stock (xStock)STRCXBuy | $101.77 | 0.29% | 1.01% | 1.00%
+ | 240 | GoМiningGOMININGBuy | $0.2953 | 0.03% | 0.42% | 0.04%
+ | 241 | TROLL (SOL)TROLLBuy | $0.1169 | 2.87% | 2.89% | 13.71%
+ | 242 | SoSoValueSOSOBuy | $0.3702 | 0.49% | 0.51% | 0.96%
+ | 243 | TronBankTBKBuy | $0.6207 | 0.89% | 0.81% | 0.00%
+ | 244 | Aster USDFUSDFBuy | $0.9978 | 0.01% | 0.14% | 0.03%
+ | 245 | 48 Club TokenKOGEBuy | $32.48 | 0.02% | 3.68% | 4.01%
+ | 246 | ViciCoinVCNTBuy | $16.97 | 0.22% | 0.06% | 1.31%
+ | 247 | Ribbita by VirtualsTIBBIRBuy | $0.1027 | 1.06% | 1.90% | 11.85%
+ | 248 | MNEEMNEEBuy | $0.9989 | 0.09% | 0.12% | 0.02%
+ | 249 | BitMart TokenBMXBuy | $0.3117 | 0.01% | 0.01% | 5.87%
+ | 250 | StandX DUSDDUSDBuy | $0.9984 | 0.01% | 0.04% | 0.06%
+ | 251 | Smilek to the BankSMILEKBuy | $0.00004996 | 0.02% | 0.02% | 0.02%
+ | 252 | RealLinkREALBuy | $0.07082 | 0.54% | 0.57% | 6.22%
+ | 253 | Rollbit CoinRLBBuy | $0.05724 | 5.65% | 10.68% | 13.07%
+ | 254 | QtumQTUMBuy | $0.8971 | 0.12% | 1.94% | 8.62%
+ | 255 | TriaTRIABuy | $0.04367 | 2.08% | 1.50% | 1.19%
+ | 256 | KaminoKMNOBuy | $0.02031 | 0.39% | 1.60% | 13.94%
+ | 257 | Official Melania MemeMELANIABuy | $0.09384 | 0.08% | 0.32% | 11.38%
+ | 258 | MegaETHMEGABuy | $0.08269 | 0.07% | 0.32% | 23.06%
+ | 259 | Tesla tokenized stock (xStock)TSLAXBuy | $413.40 | 0.16% | 3.74% | 8.11%
+ | 260 | IrysIRYSBuy | $0.03566 | 1.14% | 7.91% | 29.36%
+ | 261 | NEXPACENXPCBuy | $0.3255 | 1.08% | 3.86% | 2.01%
+ | 262 | KusamaKSMBuy | $4.98 | 0.07% | 1.78% | 8.20%
+ | 263 | 0x ProtocolZRXBuy | $0.1068 | 0.94% | 2.06% | 9.07%
+ | 264 | ORDIORDIBuy | $4.26 | 0.01% | 3.17% | 5.72%
+ | 265 | BeamBEAMBuy | $0.001746 | 0.01% | 1.69% | 11.17%
+ | 266 | RavencoinRVNBuy | $0.005516 | 0.29% | 1.46% | 6.69%
+ | 267 | YearnYFIBuy | $2,492.00 | 0.10% | 0.91% | 7.37%
+ | 268 | FourFORMBuy | $0.2329 | 0.22% | 2.93% | 10.47%
+ | 269 | Enjin CoinENJBuy | $0.04486 | 0.32% | 6.53% | 4.49%
+ | 270 | TAC ProtocolTACBuy | $0.01918 | 1.02% | 0.97% | 6.04%
+ | 271 | AIOZ NetworkAIOZBuy | $0.06962 | 3.94% | 5.15% | 1.46%
+ | 272 | OrcaORCABuy | $1.42 | 0.50% | 2.64% | 2.79%
+ | 273 | YZY MONEYYZYBuy | $0.3060 | 5.69% | 3.26% | 2.33%
+ | 274 | LightLIGHTBuy | $0.1336 | 0.09% | 2.51% | 11.52%
+ | 275 | PharosPROSBuy | $0.6081 | 0.02% | 1.84% | 12.40%
+ | 276 | Defi AppHOMEBuy | $0.02136 | 4.82% | 12.43% | 21.22%
+ | 277 | PlaysOutPLAYBuy | $0.1163 | 3.60% | 10.32% | 32.77%
+ | 278 | RoninRONBuy | $0.1034 | 0.44% | 9.33% | 2.22%
+ | 279 | ZilliqaZILBuy | $0.003966 | 0.22% | 2.14% | 4.78%
+ | 280 | SOONSOONBuy | $0.1540 | 0.50% | 2.72% | 9.19%
+ | 281 | KeetaKTABuy | $0.1453 | 0.09% | 8.03% | 9.73%
+ | 282 | SeekerSKRBuy | $0.01462 | 0.32% | 0.83% | 8.87%
+ | 283 | Theta FuelTFUELBuy | $0.01069 | 0.24% | 0.39% | 8.65%
+ | 284 | Impossible Cloud NetworkICNTBuy | $0.3101 | 0.30% | 0.74% | 16.19%
+ | 285 | Bio ProtocolBIOBuy | $0.03597 | 0.79% | 3.18% | 20.58%
+ | 286 | TurboTURBOBuy | $0.001130 | 0.30% | 0.24% | 15.65%
+ | 287 | wouldWOULDBuy | $0.07780 | 0.22% | 1.70% | 1.25%
+ | 288 | DeriveDRVBuy | $0.1054 | 0.59% | 36.75% | 28.94%
+ | 289 | SparkSPKBuy | $0.02857 | 0.35% | 2.94% | 15.22%
+ | 290 | Brett (Based)BRETTBuy | $0.007713 | 1.02% | 3.78% | 17.92%
+ | 291 | XPR NetworkXPRBuy | $0.002648 | 2.14% | 0.83% | 1.62%
+ | 292 | USDHUSDHBuy | $0.9996 | 0.01% | 0.03% | 0.01%
+ | 293 | GrassGRASSBuy | $0.3154 | 1.42% | 3.45% | 4.08%
+ | 294 | U.S. Dollar Tokenized Currency (Ondo)USDonBuy | $0.9991 | 0.02% | 0.00% | 0.04%
+ | 295 | MultiBank GroupMBGBuy | $0.3056 | 0.52% | 2.22% | 14.98%
+ | 296 | lisUSDlisUSDBuy | $0.9984 | 0.00% | 0.06% | 0.13%
+ | 297 | USDsuiUSDsuiBuy | $1.00 | 0.12% | 0.06% | 0.11%
+ | 298 | OasisROSEBuy | $0.009754 | 0.28% | 2.47% | 17.19%
+ | 299 | ComedianBANBuy | $0.07482 | 0.01% | 0.36% | 3.16%
+ | 300 | MeteoraMETBuy | $0.1440 | 0.46% | 1.73% | 9.50%
+ | 301 | CreditcoinCTCBuy | $0.1380 | 0.22% | 0.33% | 9.75%
+ | 302 | QubicQUBICBuy | $0.065402 | 0.66% | 0.89% | 7.93%
+ | 303 | MinaMINABuy | $0.05734 | 0.13% | 0.70% | 11.35%
+ | 304 | Joseon MunJSMBuy | $0.0002328 | 0.18% | 0.33% | 3.65%
+ | 305 | DuskDUSKBuy | $0.1474 | 1.18% | 1.49% | 12.38%
+ | 306 | LombardBARDBuy | $0.2270 | 0.86% | 1.46% | 15.34%
+ | 307 | Alphabet tokenized stock (xStock)GOOGLXBuy | $385.32 | 0.03% | 0.85% | 3.74%
+ | 308 | AmpAMPBuy | $0.0008400 | 0.27% | 0.37% | 4.69%
+ | 309 | Dog (Bitcoin)DOGBuy | $0.0007273 | 1.07% | 3.95% | 13.96%
+ | 310 | Quack AIQBuy | $0.02151 | 1.31% | 0.87% | 1.22%
+ | 311 | WhiteRockWHITEBuy | $0.0001117 | 0.11% | 0.17% | 73.08%
+ | 312 | SuperVerseSUPERBuy | $0.1125 | 0.37% | 1.08% | 10.19%
+ | 313 | Baby Doge CoinBabyDogeBuy | $0.094014 | 0.26% | 1.36% | 9.33%
+ | 314 | AMD Tokenised Stock (xStock)AMDxBuy | $447.15 | 0.43% | 9.28% | 0.12%
+ | 315 | ToshiTOSHIBuy | $0.0001699 | 0.23% | 0.59% | 8.58%
+ | 316 | ZetaChainZETABuy | $0.05046 | 0.03% | 1.54% | 12.20%
+ | 317 | WormholeWBuy | $0.01208 | 0.28% | 1.67% | 18.46%
+ | 318 | HoloHOTBuy | $0.0004039 | 0.59% | 1.26% | 5.21%
+ | 319 | EverythingEVBuy | $0.0007095 | 0.07% | 1.47% | 14.82%
+ | 320 | Rootstock Infrastructure FrameworkRIFBuy | $0.07084 | 0.59% | 0.04% | 5.20%
+ | 321 | AxelarAXLBuy | $0.06038 | 0.16% | 0.83% | 9.36%
+ | 322 | NumeraireNMRBuy | $9.38 | 0.17% | 1.39% | 4.42%
+ | 323 | Nervos NetworkCKBBuy | $0.001439 | 0.33% | 1.56% | 10.32%
+ | 324 | Alchemy PayACHBuy | $0.006949 | 0.20% | 0.14% | 16.53%
+ | 325 | GMXGMXBuy | $6.64 | 0.62% | 1.30% | 7.42%
+ | 326 | CysicCYSBuy | $0.4290 | 0.04% | 6.62% | 2.83%
+ | 327 | AstarASTRBuy | $0.007885 | 0.38% | 0.81% | 10.61%
+ | 328 | SP500 tokenized ETF (xStock)SPYXBuy | $742.72 | 0.14% | 0.75% | 0.22%
+ | 329 | Micron Technology Tokenized Stock (Ondo)MUonBuy | $717.85 | 0.76% | 0.58% | 9.75%
+ | 330 | PlumePLUMEBuy | $0.01217 | 0.82% | 4.00% | 7.05%
+ | 331 | Alchemist AIALCHBuy | $0.07905 | 0.16% | 0.17% | 5.76%
+ | 332 | iShares Core S&P 500 Tokenized ETF (Ondo)IVVonBuy | $747.31 | 0.29% | 0.44% | 0.29%
+ | 333 | DohrniiDHNBuy | $3.92 | 0.16% | 0.35% | 2.53%
+ | 334 | Useless CoinUSELESSBuy | $0.06658 | 1.71% | 15.01% | 5.68%
+ | 335 | MindWaveDAONILABuy | $0.07868 | 0.34% | 0.00% | 0.33%
+ | 336 | DigiByteDGBBuy | $0.003596 | 0.67% | 0.68% | 4.90%
+ | 337 | AI Rig ComplexARCBuy | $0.06510 | 2.14% | 2.15% | 5.25%
+ | 338 | VeloVELOBuy | $0.003696 | 0.08% | 3.70% | 10.06%
+ | 339 | TargonSN4Buy | $14.59 | 0.38% | 7.25% | 8.48%
+ | 340 | ConcordiumCCDBuy | $0.005113 | 0.28% | 2.46% | 8.20%
+ | 341 | BlurBLURBuy | $0.02267 | 0.49% | 3.29% | 13.79%
+ | 342 | KavaKAVABuy | $0.05867 | 0.18% | 2.33% | 6.29%
+ | 343 | WibegramWIBEBuy | $3.11 | 0.02% | 1.80% | 9.10%
+ | 344 | ZIGChainZIGBuy | $0.04509 | 1.38% | 0.25% | 22.08%
+ | 345 | GEODNETGEODBuy | $0.1444 | 0.40% | 4.05% | 10.56%
+ | 346 | Huma FinanceHUMABuy | $0.02178 | 1.12% | 3.13% | 9.87%
+ | 347 | MovementMOVEBuy | $0.01635 | 0.29% | 0.82% | 13.11%
+ | 348 | Fidelity Digital DollarFIDDBuy | $0.9996 | 0.00% | 0.02% | 0.01%
+ | 349 | ZamaZAMABuy | $0.02804 | 0.01% | 4.42% | 3.89%
+ | 350 | aelfELFBuy | $0.07497 | 0.11% | 0.02% | 7.02%
+ | 351 | UnifAI NetworkUAIBuy | $0.2569 | 6.07% | 9.52% | 7.01%
+ | 352 | OntologyONTBuy | $0.06104 | 0.93% | 3.99% | 0.93%
+ | 353 | FogoFOGOBuy | $0.01594 | 0.11% | 3.52% | 21.99%
+ | 354 | Quantix FinanceQFIBuy | $60.66 | 0.48% | 0.41% | 0.01%
+ | 355 | Jelly-My-JellyJELLYJELLYBuy | $0.06039 | 1.65% | 2.68% | 0.45%
+ | 356 | SushiSwapSUSHIBuy | $0.2105 | 0.06% | 1.36% | 9.44%
+ | 357 | Venus BUSDvBUSDBuy | $0.02230 | 0.02% | 0.02% | 0.03%
+ | 358 | ThresholdTBuy | $0.005382 | 0.64% | 0.76% | 10.85%
+ | 359 | OpenLedgerOPENBuy | $0.2059 | 0.57% | 0.39% | 11.90%
+ | 360 | FlowFLOWBuy | $0.03591 | 0.33% | 0.65% | 6.17%
+ | 361 | PolymeshPOLYXBuy | $0.05534 | 1.35% | 2.94% | 6.38%
+ | 362 | EuriteEURIBuy | $1.16 | 0.04% | 0.14% | 0.75%
+ | 363 | Peanut the SquirrelPNUTBuy | $0.05814 | 0.00% | 2.45% | 1.16%
+ | 364 | Marvell tokenized stock (xStock)MRVLXBuy | $184.56 | 1.97% | 4.40% | 2.40%
+ | 365 | NanoXNOBuy | $0.4313 | 0.00% | 1.06% | 2.88%
+ | 366 | AztecAZTECBuy | $0.01988 | 1.04% | 2.17% | 15.30%
+ | 367 | BankrCoinBNKRBuy | $0.0005732 | 0.67% | 17.12% | 37.01%
+ | 368 | Lumera HealthLURBuy | $3.74 | 0.13% | 0.24% | 9.61%
+ | 369 | ChainOpera AICOAIBuy | $0.3012 | 0.74% | 0.52% | 8.62%
+ | 370 | peaqPEAQBuy | $0.02657 | 0.69% | 3.88% | 30.42%
+ | 371 | CommonwealthCWUBuy | $0.06260 | 3.64% | 1.81% | 3.04%
+ | 372 | Mog CoinMOGBuy | $0.061444 | 0.30% | 2.25% | 12.64%
+ | 373 | KUB CoinKUBBuy | $0.8177 | 0.05% | 1.09% | 4.76%
+ | 374 | Popcat (SOL)POPCATBuy | $0.05738 | 0.39% | 2.42% | 10.19%
+ | 375 | VergeXVGBuy | $0.003376 | 0.57% | 6.04% | 1.68%
+ | 376 | Loaded LionsLIONBuy | $0.001789 | 1.04% | 1.76% | 11.61%
+ | 377 | NVIDIA Tokenized Stock (Ondo)NVDAonBuy | $224.63 | 0.24% | 0.96% | 1.22%
+ | 378 | NockchainNOCKBuy | $0.02877 | 1.48% | 20.70% | 64.74%
+ | 379 | BitDCABDCABuy | $0.6686 | 0.29% | 0.68% | 3.22%
+ | 380 | NVIDIA tokenized stock (xStock)NVDAXBuy | $224.58 | 0.19% | 0.82% | 1.12%
+ | 381 | VVS FinanceVVSBuy | $0.051243 | 0.13% | 1.26% | 8.33%
+ | 382 | RequestREQBuy | $0.06784 | 0.66% | 1.94% | 3.17%
+ | 383 | StraitsX USDXUSDBuy | $0.9995 | 0.02% | 0.01% | 0.02%
+ | 384 | liumSN51Buy | $14.05 | 0.52% | 3.26% | 17.20%
+ | 385 | MYX FinanceMYXBuy | $0.1803 | 0.66% | 1.10% | 19.07%
+ | 386 | Moca NetworkMOCABuy | $0.01256 | 0.13% | 0.58% | 13.57%
+ | 387 | PaycoinPCIBuy | $0.04976 | 0.90% | 0.89% | 2.22%
+ | 388 | KinetiqKNTQBuy | $0.1885 | 6.60% | 11.91% | 34.72%
+ | 389 | LineaLINEABuy | $0.003398 | 0.16% | 0.52% | 11.89%
+ | 390 | VeThor TokenVTHOBuy | $0.0005216 | 0.52% | 1.24% | 10.61%
+ | 391 | HashKey Platform TokenHSKBuy | $0.1505 | 0.18% | 1.23% | 6.67%
+ | 392 | Coinbase tokenized stock (xStock)COINXBuy | $194.93 | 0.06% | 1.34% | 3.39%
+ | 393 | Non-Playable CoinNPCBuy | $0.006815 | 1.52% | 1.80% | 13.72%
+ | 394 | XYOXYOBuy | $0.003727 | 0.06% | 0.46% | 5.31%
+ | 395 | SiacoinSCBuy | $0.0009164 | 0.12% | 0.01% | 5.69%
+ | 396 | Moo Deng (moodengsol.com)MOODENGBuy | $0.05144 | 0.04% | 2.89% | 11.08%
+ | 397 | Holoworld AIHOLOBuy | $0.07899 | 0.64% | 0.39% | 8.18%
+ | 398 | Matrixdock GoldXAUMBuy | $4,525.20 | 0.09% | 0.72% | 3.23%
+ | 399 | RedStoneREDBuy | $0.1296 | 0.56% | 3.09% | 7.35%
+ | 400 | Collector CryptCARDSBuy | $0.1269 | 2.64% | 19.27% | 9.39%
+ | 401 | ChiaXCHBuy | $3.49 | 0.35% | 4.30% | 47.88%
+ | 402 | BNB Attestation ServiceBASBuy | $0.02004 | 1.57% | 2.30% | 15.31%
+ | 403 | Law Blocks (AI)LBTBuy | $0.2044 | 0.06% | 0.75% | 0.58%
+ | 404 | MetYaMYBuy | $0.05054 | 0.58% | 1.93% | 1.50%
+ | 405 | ZORAZORABuy | $0.01114 | 0.03% | 4.40% | 11.27%
+ | 406 | OpenServSERVBuy | $0.06453 | 0.42% | 17.73% | 193.76%
+ | 407 | cat in a dogs worldMEWBuy | $0.0005589 | 0.15% | 1.48% | 11.16%
+ | 408 | BurnedfiBURNBuy | $4.01 | 0.49% | 1.07% | 3.36%
+ | 409 | StorX NetworkSRXBuy | $0.05939 | 0.01% | 0.34% | 0.26%
+ | 410 | Pirate ChainARRRBuy | $0.2513 | 0.29% | 11.07% | 23.77%
+ | 411 | TellorTRBBuy | $17.79 | 0.01% | 3.88% | 6.63%
+ | 412 | ScoreSN44Buy | $11.42 | 1.28% | 3.89% | 4.43%
+ | 413 | WavesWAVESBuy | $0.3864 | 0.41% | 2.14% | 6.09%
+ | 414 | NotcoinNOTBuy | $0.0004949 | 0.94% | 0.75% | 7.60%
+ | 415 | CeloCELOBuy | $0.08129 | 0.45% | 1.78% | 12.12%
+ | 416 | io.netIOBuy | $0.1455 | 0.11% | 3.96% | 3.79%
+ | 417 | Magma FinanceMAGMABuy | $0.2539 | 1.98% | 4.85% | 18.87%
+ | 418 | StorjSTORJBuy | $0.1122 | 0.36% | 4.74% | 6.04%
+ | 419 | OsmosisOSMOBuy | $0.06145 | 1.29% | 7.89% | 24.64%
+ | 420 | Fabric ProtocolROBOBuy | $0.02134 | 0.22% | 3.65% | 4.76%
+ | 421 | CasperCSPRBuy | $0.002970 | 0.69% | 1.78% | 0.39%
+ | 422 | World Mobile TokenWMTXBuy | $0.05522 | 0.04% | 0.66% | 14.24%
+ | 423 | Magic EdenMEBuy | $0.09384 | 0.19% | 0.38% | 16.22%
+ | 424 | Fractal BitcoinFBBuy | $0.4566 | 0.87% | 0.11% | 3.52%
+ | 425 | StatusSNTBuy | $0.009686 | 0.28% | 0.08% | 5.35%
+ | 426 | MANTRAMANTRABuy | $0.009203 | 0.36% | 1.86% | 13.83%
+ | 427 | AleoALEOBuy | $0.04123 | 1.38% | 5.09% | 9.97%
+ | 428 | OreOREBuy | $100.88 | 1.44% | 7.56% | 40.19%
+ | 429 | Mask NetworkMASKBuy | $0.4627 | 0.40% | 3.20% | 9.74%
+ | 430 | AnkrANKRBuy | $0.004613 | 0.42% | 1.59% | 9.33%
+ | 431 | VenusXVSBuy | $2.82 | 0.74% | 2.98% | 3.33%
+ | 432 | VanaVANABuy | $1.52 | 0.38% | 2.91% | 3.33%
+ | 433 | AvantisAVNTBuy | $0.1409 | 0.11% | 4.13% | 6.42%
+ | 434 | SuccinctPROVEBuy | $0.2333 | 1.00% | 5.00% | 10.41%
+ | 435 | VNDCVNDCBuy | $0.00003214 | 0.00% | 0.56% | 0.60%
+ | 436 | TerraLUNABuy | $0.06386 | 0.04% | 1.86% | 4.84%
+ | 437 | PlaynanceGCOINBuy | $0.001796 | 0.54% | 2.35% | 49.43%
+ | 438 | B3 (Base)B3Buy | $0.0009673 | 0.25% | 5.97% | 18.43%
+ | 439 | SpacecoinSPACEBuy | $0.008977 | 0.48% | 2.94% | 16.54%
+ | 440 | GensynAIBuy | $0.03429 | 1.46% | 2.78% | 23.13%
+ | 441 | AltlayerALTBuy | $0.007227 | 0.55% | 8.15% | 4.31%
+ | 442 | InitVerseINIBuy | $0.08145 | 0.18% | 34.61% | 37.28%
+ | 443 | Vanguard Total World Tokenised ETF (xStock)VTxBuy | $153.62 | 0.00% | 0.03% | 1.35%
+ | 444 | EscoinTokenELGBuy | $0.2809 | 0.17% | 0.51% | 0.69%
+ | 445 | OpenGradientOPGBuy | $0.2313 | 1.23% | 4.87% | 9.05%
+ | 446 | ZEROBASEZBTBuy | $0.1565 | 0.95% | 4.57% | 7.90%
+ | 447 | VitalumVAMBuy | $0.1283 | 0.44% | 0.62% | 2.49%
+ | 448 | GlidrGLIDRBuy | $1.22 | 0.35% | 0.29% | 2.22%
+ | 449 | BabylonBABYBuy | $0.01532 | 0.33% | 1.54% | 9.36%
+ | 450 | RenzoREZBuy | $0.005065 | 1.68% | 1.28% | 22.69%
+ | 451 | BOOK OF MEMEBOMEBuy | $0.0006250 | 0.73% | 1.02% | 4.60%
+ | 452 | UnitasUPBuy | $0.2938 | 0.34% | 18.11% | 59.36%
+ | 453 | Nasdaq tokenized ETF (xStock)QQQXBuy | $710.76 | 0.21% | 1.08% | 0.58%
+ | 454 | iShares Bitcoin Trust Tokenized Stock (Ondo)IBITonBuy | $43.68 | 0.58% | 0.43% | 2.43%
+ | 455 | SolayerLAYERBuy | $0.09535 | 0.89% | 1.50% | 4.75%
+ | 456 | UMAUMABuy | $0.4708 | 0.62% | 3.11% | 3.93%
+ | 457 | ssv.networkSSVBuy | $2.61 | 0.57% | 3.42% | 7.01%
+ | 458 | BSquared NetworkB2Buy | $0.6305 | 0.73% | 1.06% | 0.20%
+ | 459 | aPrioriAPRBuy | $0.1709 | 0.32% | 2.13% | 19.00%
+ | 460 | SuperTrustSUTBuy | $0.2239 | 2.82% | 40.05% | 63.95%
+ | 461 | GOHOMEGOHOMEBuy | $84.41 | 0.09% | 0.16% | 3.36%
+ | 462 | KGeNKGENBuy | $0.1992 | 0.24% | 1.11% | 19.01%
+ | 463 | SPDR S&P 500 Tokenized ETF (Ondo)SPYonBuy | $742.63 | 0.29% | 0.55% | 0.38%
+ | 464 | Meta tokenized stock (xStock)METAXBuy | $605.01 | 0.32% | 0.42% | 1.33%
+ | 465 | IoTeXIOTXBuy | $0.004371 | 0.43% | 0.06% | 15.52%
+ | 466 | SPACE IDIDBuy | $0.02961 | 0.26% | 3.27% | 9.84%
+ | 467 | SubsquidSQDBuy | $0.03962 | 1.71% | 6.30% | 7.98%
+ | 468 | MoonbirdsBIRBBuy | $0.1436 | 0.71% | 5.68% | 5.94%
+ | 469 | BIMBIMBuy | $1.35 | 0.37% | 0.89% | 5.12%
+ | 470 | Aegis YUSDYUSDBuy | $0.9977 | 0.00% | 0.15% | 0.52%
+ | 471 | Ton Strategy tokenized stock (xStock)TONXXBuy | $3.18 | 0.00% | 9.14% | 14.05%
+ | 472 | FrankencoinZCHFBuy | $1.26 | 0.02% | 0.05% | 0.91%
+ | 473 | Pax DollarUSDPBuy | $0.9986 | 0.01% | 0.05% | 0.03%
+ | 474 | NeiroNEIROBuy | $0.00009627 | 0.05% | 8.92% | 3.88%
+ | 475 | KAIOKAIOBuy | $0.05929 | 0.08% | 5.46% | 25.56%
+ | 476 | AIHubAIHBuy | $34.46 | 0.03% | 0.66% | 12.60%
+ | 477 | CROSSCROSSBuy | $0.09742 | 2.71% | 2.40% | 10.50%
+ | 478 | Gemini DollarGUSDBuy | $0.9994 | 0.01% | 0.14% | 0.10%
+ | 479 | Invesco QQQ Tokenized ETF (Ondo)QQQonBuy | $711.22 | 0.19% | 1.04% | 0.44%
+ | 480 | HyperlaneHYPERBuy | $0.1174 | 0.20% | 0.32% | 12.07%
+ | 481 | Frax (prev. FXS)FRAXBuy | $0.4149 | 0.25% | 0.04% | 13.36%
+ | 482 | ConstellationDAGBuy | $0.01377 | 0.36% | 3.10% | 31.70%
+ | 483 | AntFunANTFUNBuy | $0.02094 | 0.80% | 0.05% | 1111864.91%
+ | 484 | ICONICXBuy | $0.03594 | 0.50% | 2.21% | 6.84%
+ | 485 | PumpMemePMBuy | $1.23 | 0.30% | 0.71% | 2.36%
+ | 486 | CoreCOREBuy | $0.03638 | 0.55% | 1.31% | 11.05%
+ | 487 | Core MSCI Emerging Markets Tokenised ETF (xStock)IEMGxBuy | $78.32 | 0.00% | 0.00% | 6.39%
+ | 488 | ArdorARDRBuy | $0.03916 | 16.80% | 0.87% | 7.14%
+ | 489 | ApeX ProtocolAPEXBuy | $0.2815 | 0.24% | 0.97% | 3.43%
+ | 490 | Rocket PoolRPLBuy | $1.73 | 0.34% | 1.81% | 12.80%
+ | 491 | ECOMIOMIBuy | $0.0001373 | 0.12% | 1.21% | 3.55%
+ | 492 | SnekSNEKBuy | $0.0005187 | 1.44% | 0.33% | 5.11%
+ | 493 | PythiaPYTHIABuy | $0.03870 | 4.82% | 0.23% | 10.89%
+ | 494 | ChangeNOW TokenNOWBuy | $0.4545 | 0.00% | 1.58% | 8.01%
+ | 495 | SomniaSOMIBuy | $0.1575 | 0.43% | 0.11% | 12.21%
+ | 496 | Wiki CatWKCBuy | $0.077112 | 0.18% | 0.83% | 19.56%
+ | 497 | SKALESKLBuy | $0.006176 | 0.08% | 1.75% | 10.70%
+ | 498 | GravityGBuy | $0.003537 | 0.24% | 2.25% | 10.27%
+ | 499 | BORABORABuy | $0.03446 | 0.18% | 1.79% | 4.27%
+ | 500 | VelvetVELVETBuy | $0.1026 | 2.22% | 2.80% | 16.98%
+ | 501 | BUSDBUSDBuy | $0.9999 | 0.00% | 0.03% | 0.03%
+ | 502 | Dogelon MarsELONBuy | $0.073787 | 0.37% | 1.61% | 5.55%
+ | 503 | Vanta NetworkVANTABuy | $8.74 | 0.57% | 4.23% | 11.43%
+ | 504 | Alphabet Class A Tokenized Stock (Ondo)GOOGLonBuy | $385.45 | 0.04% | 0.71% | 3.74%
+ | 505 | iExec RLCRLCBuy | $0.4229 | 0.22% | 2.59% | 10.18%
+ | 506 | Merlin ChainMERLBuy | $0.02869 | 1.13% | 0.32% | 18.03%
+ | 507 | Manta NetworkMANTABuy | $0.07770 | 0.04% | 0.93% | 5.60%
+ | 508 | COTICOTIBuy | $0.01287 | 0.64% | 4.38% | 12.81%
+ | 509 | BancorBNTBuy | $0.3370 | 0.37% | 1.80% | 0.52%
+ | 510 | PowerledgerPOWRBuy | $0.06405 | 0.16% | 1.71% | 1.34%
+ | 511 | JanctionJCTBuy | $0.003150 | 2.67% | 2.72% | 22.74%
+ | 512 | Intel tokenized stock (xStock)INTCXBuy | $115.97 | 1.81% | 5.39% | 4.49%
+ | 513 | Rekt (rekt.com)REKTBuy | $0.061288 | 0.39% | 5.63% | 13.22%
+ | 514 | BandBANDBuy | $0.2049 | 0.22% | 0.94% | 10.22%
+ | 515 | Russell 2000 Tokenised ETF (xStock)IWMxBuy | $277.90 | 0.00% | 0.00% | 2.23%
+ | 516 | Pundi X (New)PUNDIXBuy | $0.1393 | 0.03% | 1.22% | 8.96%
+ | 517 | MangoMNGOBuy | $0.03210 | 2.34% | 0.49% | 0.64%
+ | 518 | OrbsORBSBuy | $0.008191 | 0.21% | 0.36% | 5.71%
+ | 519 | BounceBitBBBuy | $0.03172 | 4.15% | 15.18% | 2.18%
+ | 520 | Celo DollarCUSDBuy | $1.00 | 0.00% | 0.01% | 0.03%
+ | 521 | Open CampusEDUBuy | $0.04679 | 0.79% | 4.16% | 6.34%
+ | 522 | GigachadGIGABuy | $0.003805 | 2.06% | 7.37% | 7.78%
+ | 523 | MetaMask USDmUSDBuy | $1.01 | 0.07% | 0.91% | 1.93%
+ | 524 | MVLMVLBuy | $0.001264 | 0.02% | 0.24% | 3.18%
+ | 525 | StarpowerSTARBuy | $0.1886 | 1.62% | 1.03% | 160.47%
+ | 526 | PerlePRLBuy | $0.2002 | 0.14% | 0.05% | 19.56%
+ | 527 | TerraClassicUSDUSTCBuy | $0.006286 | 0.87% | 1.92% | 6.92%
+ | 528 | ConstitutionDAOPEOPLEBuy | $0.006905 | 0.24% | 1.74% | 12.10%
+ | 529 | IOSTIOSTBuy | $0.001060 | 0.26% | 0.90% | 7.89%
+ | 530 | UPCXUPCBuy | $0.2795 | 0.03% | 0.75% | 5.01%
+ | 531 | AmpleforthAMPLBuy | $1.22 | 0.00% | 0.46% | 1.36%
+ | 532 | UNIPOLYUNPBuy | $0.1578 | 0.24% | 0.67% | 2.22%
+ | 533 | Decentralized SocialDESOBuy | $3.87 | 0.42% | 0.80% | 0.48%
+ | 534 | Anchored Coins AEURAEURBuy | $1.15 | 0.32% | 0.53% | 0.92%
+ | 535 | EspressoESPBuy | $0.06563 | 0.45% | 0.90% | 7.71%
+ | 536 | SMARTSMARTBuy | $0.005066 | 0.21% | 0.97% | 3.35%
+ | 537 | AtoshiATOSBuy | $0.03736 | 0.00% | 1.39% | 3.74%
+ | 538 | Giggle FundGIGGLEBuy | $34.09 | 0.59% | 3.56% | 2.37%
+ | 539 | CyberCYBERBuy | $0.4782 | 0.02% | 1.06% | 11.93%
+ | 540 | SwftCoinSWFTCBuy | $0.003350 | 0.15% | 0.49% | 3.61%
+ | 541 | PropyPROBuy | $0.3349 | 1.13% | 1.16% | 3.41%
+ | 542 | BedrockBRBuy | $0.1277 | 0.40% | 2.44% | 5.23%
+ | 543 | BackpackBPBuy | $0.1335 | 0.08% | 1.27% | 9.15%
+ | 544 | Gold tokenized ETF (xStock)GLDXBuy | $415.47 | 0.10% | 0.44% | 3.75%
+ | 545 | GoPlus SecurityGPSBuy | $0.007190 | 0.05% | 3.78% | 3.33%
+ | 546 | Locus ChainLOCUSBuy | $0.007925 | 0.99% | 2.38% | 7.42%
+ | 547 | MicroStrategy tokenized stock (xStock)MSTRXBuy | $167.74 | 0.30% | 0.83% | 6.45%
+ | 548 | Liquity BOLDBOLDBuy | $0.9999 | 0.00% | 0.12% | 0.12%
+ | 549 | MemecoinMEMEBuy | $0.0005193 | 0.29% | 2.41% | 12.28%
+ | 550 | BitwayBTWBuy | $0.01486 | 0.23% | 0.95% | 6.67%
+ | 551 | Schwab International Equity Tokenised ETF (xStock)SCHFxBuy | $26.75 | 0.00% | 0.79% | 2.90%
+ | 552 | DEAPcoinDEPBuy | $0.001093 | 0.01% | 0.04% | 0.98%
+ | 553 | IlluviumILVBuy | $4.44 | 0.33% | 1.12% | 9.58%
+ | 554 | HiveHIVEBuy | $0.05961 | 0.46% | 1.24% | 5.72%
+ | 555 | MobileCoinMOBBuy | $0.1636 | 1.41% | 6.46% | 4.41%
+ | 556 | CARVCARVBuy | $0.05480 | 0.48% | 1.01% | 11.71%
+ | 557 | WOOWOOBuy | $0.01707 | 0.03% | 1.34% | 10.34%
+ | 558 | Global X Copper Miners Tokenised ETF (xStock)COPXxBuy | $81.92 | 0.00% | 3.42% | 8.39%
+ | 559 | Bounce TokenAUCTIONBuy | $4.63 | 0.15% | 0.62% | 4.59%
+ | 560 | τemplarSN3Buy | $7.57 | 0.56% | 5.35% | 14.68%
+ | 561 | aixbtAIXBTBuy | $0.03185 | 0.65% | 2.58% | 3.96%
+ | 562 | StaikaSTIKBuy | $0.2214 | 0.04% | 8.36% | 3.33%
+ | 563 | GMTGMTBuy | $0.01019 | 0.39% | 0.65% | 16.95%
+ | 564 | Ontology GasONGBuy | $0.06704 | 0.12% | 0.25% | 3.81%
+ | 565 | Oracle tokenized stock (xStock)ORCLXBuy | $184.17 | 0.00% | 0.54% | 2.68%
+ | 566 | CapyboboPYBOBOBuy | $0.001011 | 0.38% | 0.72% | 26.30%
+ | 567 | iShares Silver Trust Tokenized ETF (Ondo)SLVonBuy | $68.52 | 0.29% | 1.41% | 14.89%
+ | 568 | CornCORNBuy | $0.05933 | 0.96% | 7.37% | 115.30%
+ | 569 | ArkARKBuy | $0.1609 | 0.28% | 1.72% | 9.06%
+ | 570 | EulerEULBuy | $1.28 | 0.14% | 2.10% | 18.22%
+ | 571 | APROATBuy | $0.1233 | 2.78% | 2.84% | 22.56%
+ | 572 | LCXLCXBuy | $0.03243 | 1.31% | 3.98% | 7.25%
+ | 573 | HarmonyONEBuy | $0.002022 | 0.41% | 0.12% | 13.37%
+ | 574 | KRAQ Tokenised Stock (xStock)KRAQxBuy | $9.95 | 0.00% | 0.03% | 1.79%
+ | 575 | Tornado CashTORNBuy | $5.71 | 0.70% | 4.14% | 12.83%
+ | 576 | EthereumPoWETHWBuy | $0.2787 | 1.07% | 5.02% | 10.30%
+ | 577 | DOGSDOGSBuy | $0.00005812 | 2.35% | 5.21% | 0.89%
+ | 578 | Kyber Network Crystal v2KNCBuy | $0.1434 | 0.73% | 1.28% | 2.41%
+ | 579 | SignSIGNBuy | $0.01302 | 0.43% | 1.49% | 16.34%
+ | 580 | Microsoft tokenized stock (xStock)MSFTXBuy | $418.77 | 0.00% | 0.41% | 2.97%
+ | 581 | Victoria VRVRBuy | $0.001775 | 1.55% | 1.19% | 5.14%
+ | 582 | ClearpoolCPOOLBuy | $0.03056 | 0.49% | 2.37% | 15.02%
+ | 583 | SteemSTEEMBuy | $0.05406 | 0.00% | 1.16% | 6.80%
+ | 584 | CivicCVCBuy | $0.02960 | 0.06% | 0.05% | 5.85%
+ | 585 | Berkshire Hathaway tokenized stock (xStock)BRK.BXBuy | $481.27 | 0.00% | 1.35% | 0.57%
+ | 586 | Across ProtocolACXBuy | $0.04157 | 0.06% | 0.30% | 2.59%
+ | 587 | Particle NetworkPARTIBuy | $0.05421 | 0.65% | 0.66% | 10.33%
+ | 588 | API3API3Buy | $0.3381 | 0.23% | 1.56% | 9.45%
+ | 589 | XPIN NetworkXPINBuy | $0.001226 | 0.68% | 1.29% | 2.13%
+ | 590 | Big TimeBIGTIMEBuy | $0.01223 | 0.27% | 2.33% | 11.10%
+ | 591 | FluxFLUXBuy | $0.07102 | 0.17% | 3.14% | 9.33%
+ | 592 | BonfidaFIDABuy | $0.02928 | 1.70% | 42.74% | 61.87%
+ | 593 | WAXWAXPBuy | $0.006279 | 0.06% | 0.59% | 6.25%
+ | 594 | Lista DAOLISTABuy | $0.07904 | 0.05% | 1.63% | 10.42%
+ | 595 | Apple tokenized stock (xStock)AAPLXBuy | $300.52 | 0.23% | 0.80% | 0.17%
+ | 596 | ChainbaseCBuy | $0.08221 | 0.37% | 0.61% | 0.80%
+ | 597 | Liquity USDLUSDBuy | $1.00 | 0.04% | 0.03% | 0.06%
+ | 598 | USDKUSDKBuy | $0.9967 | 0.00% | 2.18% | 0.66%
+ | 599 | SecretSCRTBuy | $0.08276 | 1.41% | 4.71% | 16.74%
+ | 600 | SATS (Ordinals)SATSBuy | $0.071351 | 0.14% | 2.44% | 5.01%
+ | 601 | Tokenlon Network TokenLONBuy | $0.2282 | 0.08% | 0.03% | 2.87%
+ | 602 | Uquid CoinUQCBuy | $2.81 | 0.00% | 0.30% | 0.11%
+ | 603 | UNS TOKENUNSBuy | $0.2665 | 0.00% | 0.00% | 6.72%
+ | 604 | AI Analysis TokenAIATBuy | $0.1922 | 1.07% | 4.40% | 10.55%
+ | 605 | LiskLSKBuy | $0.1200 | 0.18% | 1.93% | 6.47%
+ | 606 | Infinity GroundAINBuy | $0.09282 | 2.28% | 14.66% | 23.61%
+ | 607 | BrevisBREVBuy | $0.1117 | 0.48% | 0.88% | 9.68%
+ | 608 | Phala NetworkPHABuy | $0.03320 | 0.37% | 0.64% | 4.23%
+ | 609 | IQIQBuy | $0.001072 | 0.11% | 0.28% | 4.50%
+ | 610 | ShentuCTKBuy | $0.1733 | 0.74% | 3.04% | 12.79%
+ | 611 | BlastBLASTBuy | $0.0004467 | 0.29% | 0.22% | 9.05%
+ | 612 | Klickl TokenKLKBuy | $0.2748 | 0.08% | 0.83% | 9.17%
+ | 613 | Electronic USDeUSDBuy | $0.9993 | 0.02% | 0.02% | 0.15%
+ | 614 | AudiusAUDIOBuy | $0.01929 | 0.20% | 0.82% | 7.83%
+ | 615 | CartesiCTSIBuy | $0.02997 | 0.17% | 0.20% | 7.53%
+ | 616 | SapienSAPIENBuy | $0.1095 | 1.49% | 6.81% | 8.04%
+ | 617 | iShares Silver Trust Tokenised ETF (xStock)SLVxBuy | $68.68 | 0.16% | 1.80% | 14.75%
+ | 618 | Spell TokenSPELLBuy | $0.0001591 | 0.14% | 0.63% | 7.04%
+ | 619 | ArkhamARKMBuy | $0.1210 | 0.40% | 3.54% | 11.99%
+ | 620 | MEET48IDOLBuy | $0.02594 | 0.91% | 0.66% | 10.24%
+ | 621 | deBridgeDBRBuy | $0.01409 | 0.74% | 0.88% | 0.14%
+ | 622 | Yield Guild GamesYGGBuy | $0.03684 | 0.12% | 1.24% | 13.03%
+ | 623 | Collect on FanableCOLLECTBuy | $0.05015 | 1.07% | 4.49% | 13.40%
+ | 624 | SymbolXYMBuy | $0.004132 | 0.42% | 0.77% | 6.84%
+ | 625 | XertraSTRAXBuy | $0.01241 | 0.91% | 1.72% | 7.28%
+ | 626 | Bit Digital Tokenised Stock (xStock)BTBTxBuy | $1.86 | 0.00% | 0.00% | 0.00%
+ | 627 | dKargoDKABuy | $0.005358 | 0.39% | 1.10% | 10.24%
+ | 628 | Cisco tokenized stock (xStock)CSCOXBuy | $115.60 | 0.00% | 2.33% | 15.29%
+ | 629 | MiL.kMLKBuy | $0.04810 | 0.91% | 1.77% | 8.61%
+ | 630 | MomentumMMTBuy | $0.1295 | 0.40% | 2.33% | 3.25%
+ | 631 | AutonomiANTBuy | $0.08046 | 0.49% | 0.36% | 6.94%
+ | 632 | Metal DAOMTLBuy | $0.2897 | 0.17% | 0.38% | 8.35%
+ | 633 | Tesla Tokenized Stock (Ondo)TSLAonBuy | $412.68 | 0.07% | 3.77% | 8.37%
+ | 634 | TBLL tokenized ETF (xStock)TBLLXBuy | $105.76 | 0.00% | 0.96% | 0.21%
+ | 635 | Wirex TokenWXTBuy | $0.002600 | 0.42% | 3.74% | 8.83%
+ | 636 | GUNZGUNBuy | $0.01301 | 0.23% | 0.87% | 9.49%
+ | 637 | AergoAERGOBuy | $0.05260 | 1.06% | 1.74% | 3.75%
+ | 638 | LiquityLQTYBuy | $0.2677 | 0.23% | 1.75% | 13.16%
+ | 639 | MetisMETISBuy | $3.47 | 0.12% | 3.04% | 7.93%
+ | 640 | MoonriverMOVRBuy | $2.22 | 0.25% | 0.41% | 14.43%
+ | 641 | FLock.ioFLOCKBuy | $0.06965 | 0.16% | 3.09% | 8.74%
+ | 642 | ISLMISLMBuy | $0.01162 | 0.04% | 0.70% | 0.69%
+ | 643 | NillionNILBuy | $0.05646 | 0.82% | 12.91% | 10.97%
+ | 644 | Cetus ProtocolCETUSBuy | $0.02669 | 0.14% | 0.87% | 15.41%
+ | 645 | ChainGPTCGPTBuy | $0.02729 | 2.24% | 0.58% | 12.24%
+ | 646 | OpinionOPNBuy | $0.1790 | 1.07% | 5.61% | 1.34%
+ | 647 | CheeleeCHEELBuy | $0.4415 | 0.22% | 0.31% | 0.55%
+ | 648 | DFDV tokenized stock (xStock)DFDVxBuy | $4.39 | 0.14% | 0.28% | 5.99%
+ | 649 | UsualUSUALBuy | $0.01400 | 0.09% | 2.90% | 10.81%
+ | 650 | GameBuildGAMEBuy | $0.001306 | 0.52% | 0.17% | 4.89%
+ | 651 | ArcBlockABTBuy | $0.2525 | 0.51% | 3.05% | 13.55%
+ | 652 | iotaSN9Buy | $6.19 | 1.13% | 7.33% | 4.93%
+ | 653 | Cobak TokenCBKBuy | $0.2479 | 0.06% | 0.99% | 3.33%
+ | 654 | BiconomyBICOBuy | $0.02469 | 0.78% | 4.18% | 4.98%
+ | 655 | Sonic SVMSONICBuy | $0.03778 | 0.04% | 1.27% | 10.00%
+ | 656 | wojak (wojakcto.com)WOJAKBuy | $0.078069 | 4.17% | 9.11% | 23.47%
+ | 657 | SuperformUPBuy | $0.1281 | 0.97% | 5.78% | 34.01%
+ | 658 | Pocket NetworkPOKTBuy | $0.01046 | 0.03% | 0.12% | 11.31%
+ | 659 | Mango NetworkMGOBuy | $0.01526 | 0.40% | 0.48% | 1.06%
+ | 660 | Stronghold SHxSHXBuy | $0.004217 | 0.52% | 0.64% | 8.36%
+ | 661 | IRISnetIRISBuy | $0.01493 | 1.33% | 65.93% | 13.09%
+ | 662 | TokenPocketTPTBuy | $0.007022 | 0.08% | 9.32% | 10.18%
+ | 663 | Alaya Governance TokenAGTBuy | $0.01052 | 1.11% | 4.47% | 15.09%
+ | 664 | AI CompanionsAICBuy | $0.03222 | 1.02% | 13.11% | 15.17%
+ | 665 | WalletConnect TokenWCTBuy | $0.06292 | 0.37% | 4.64% | 3.40%
+ | 666 | AnimecoinANIMEBuy | $0.004351 | 0.07% | 1.55% | 8.62%
+ | 667 | ZentryZENTBuy | $0.002999 | 0.30% | 0.07% | 4.88%
+ | 668 | RujiraRUJIBuy | $0.2990 | 1.53% | 1.95% | 21.87%
+ | 669 | FreysaFAIBuy | $0.002915 | 0.42% | 0.81% | 12.87%
+ | 670 | SLTSLTBuy | $2.80 | 0.15% | 0.44% | 2.69%
+ | 671 | AevoAEVOBuy | $0.02593 | 0.18% | 0.47% | 9.87%
+ | 672 | Bitmine Tokenised Stock (xStock)BMNRxBuy | $19.37 | 0.06% | 3.52% | 9.78%
+ | 673 | RateXRTXBuy | $1.34 | 0.17% | 0.68% | 2.22%
+ | 674 | tokenbotCLANKERBuy | $23.89 | 1.34% | 0.79% | 2.53%
+ | 675 | Smooth Love PotionSLPBuy | $0.0006485 | 1.27% | 0.84% | 10.18%
+ | 676 | GradientsSN56Buy | $5.63 | 0.58% | 4.55% | 13.11%
+ | 677 | ChintaiCHEXBuy | $0.01884 | 0.14% | 4.24% | 14.19%
+ | 678 | AnomaXANBuy | $0.009374 | 0.10% | 8.44% | 0.08%
+ | 679 | ErgoERGBuy | $0.2811 | 0.17% | 0.59% | 7.67%
+ | 680 | LoopringLRCBuy | $0.01699 | 2.31% | 4.40% | 4.85%
+ | 681 | Swarm NetworkTRUTHBuy | $0.01112 | 0.04% | 5.11% | 53.50%
+ | 682 | PixelsPIXELBuy | $0.006834 | 0.00% | 0.64% | 16.75%
+ | 683 | DefinitiveEDGEBuy | $0.09189 | 1.00% | 2.12% | 12.88%
+ | 684 | pippinPIPPINBuy | $0.02306 | 0.34% | 0.08% | 4.70%
+ | 685 | Isiklar CoinISIKCBuy | $0.2299 | 0.02% | 0.16% | 0.05%
+ | 686 | Intel Tokenized Stock (Ondo)INTConBuy | $115.79 | 1.72% | 5.16% | 4.32%
+ | 687 | MiraMIRABuy | $0.08078 | 1.18% | 4.67% | 3.43%
+ | 688 | ZerebroZEREBROBuy | $0.02277 | 1.62% | 2.39% | 35.21%
+ | 689 | sUSDSUSDBuy | $0.6935 | 0.09% | 9.54% | 2.10%
+ | 690 | Lorenzo ProtocolBANKBuy | $0.03734 | 0.09% | 0.62% | 13.57%
+ | 691 | Kishu InuKISHUBuy | $0.092432 | 0.42% | 9.10% | 16.28%
+ | 692 | Faith TribeFTRBBuy | $0.005497 | 0.04% | 0.41% | 6.09%
+ | 693 | OhoOHOBuy | $0.0009232 | 0.63% | 0.49% | 2.71%
+ | 694 | OLAXBTAIOBuy | $0.09669 | 0.47% | 3.02% | 3.25%
+ | 695 | Adventure GoldAGLDBuy | $0.2399 | 1.07% | 3.64% | 7.43%
+ | 696 | Tokamak NetworkTOKAMAKBuy | $0.5069 | 0.05% | 0.47% | 8.03%
+ | 697 | Tether Gold TokensXAUT0Buy | $4,518.94 | 0.26% | 0.24% | 3.62%
+ | 698 | CrowdStrike tokenized stock (xStock)CRWDXBuy | $643.27 | 4.78% | 3.62% | 18.09%
+ | 699 | PonkePONKEBuy | $0.03982 | 0.94% | 8.75% | 16.63%
+ | 700 | ZeebuZBUBuy | $0.1227 | 0.09% | 0.13% | 1.15%
+ | 701 | MediBlocMEDBuy | $0.002068 | 0.27% | 0.01% | 4.56%
+ | 702 | LagrangeLABuy | $0.1133 | 0.03% | 2.26% | 19.02%
+ | 703 | KnoxNetKNXBuy | $0.02186 | 0.79% | 4.22% | 18.03%
+ | 704 | TQQQ tokenized ETF (xStock)TQQQXBuy | $76.06 | 0.35% | 3.79% | 1.02%
+ | 705 | EclipseESBuy | $0.1644 | 0.02% | 3.47% | 7.08%
+ | 706 | Trusta.AITABuy | $0.07053 | 2.04% | 0.44% | 36.45%
+ | 707 | StrikeXSTRXBuy | $0.02495 | 0.13% | 0.55% | 17.85%
+ | 708 | QuarkChainQKCBuy | $0.002974 | 0.07% | 0.99% | 6.47%
+ | 709 | RailgunRAILBuy | $1.50 | 0.11% | 9.19% | 10.24%
+ | 710 | CatizenCATIBuy | $0.05048 | 0.67% | 0.89% | 21.95%
+ | 711 | OrizonORIBuy | $56.94 | 0.78% | 3.00% | 2.67%
+ | 712 | TreasureMAGICBuy | $0.06447 | 0.18% | 2.75% | 5.41%
+ | 713 | ChromiaCHRBuy | $0.02201 | 0.47% | 0.40% | 14.90%
+ | 714 | DIADIABuy | $0.1791 | 0.17% | 1.00% | 10.46%
+ | 715 | SynFuturesFBuy | $0.005217 | 0.03% | 3.06% | 8.22%
+ | 716 | OpenKaitoSN5Buy | $6.12 | 0.49% | 5.14% | 2.57%
+ | 717 | XaiXAIBuy | $0.01040 | 0.11% | 0.90% | 11.90%
+ | 718 | NosanaNOSBuy | $0.2943 | 0.27% | 5.00% | 14.07%
+ | 719 | ROGin AIROGBuy | $0.3132 | 0.54% | 1.00% | 5.02%
+ | 720 | Naoris ProtocolNAORISBuy | $0.03497 | 1.83% | 6.56% | 71.34%
+ | 721 | DoodlesDOODBuy | $0.002687 | 0.19% | 0.01% | 10.01%
+ | 722 | OrblerORBRBuy | $0.02044 | 0.00% | 0.21% | 11.99%
+ | 723 | LUSDLUSDBuy | $0.9989 | 0.02% | 0.02% | 0.04%
+ | 724 | SuperWalkGRNDBuy | $0.02125 | 0.30% | 2.23% | 7.27%
+ | 725 | txTXBuy | $0.008343 | 0.05% | 2.39% | 14.58%
+ | 726 | BifrostBFCBuy | $0.01489 | 0.09% | 0.96% | 8.95%
+ | 727 | REALASSETBuy | $0.1831 | 0.69% | 0.70% | 55.51%
+ | 728 | EGL1EGL1Buy | $0.02055 | 0.04% | 1.38% | 0.52%
+ | 729 | Ready CardsREADYBuy | $0.02049 | 1.74% | 1.60% | 25.21%
+ | 730 | CodattaXNYBuy | $0.008203 | 0.97% | 1.13% | 12.18%
+ | 731 | Comtech GoldCGOBuy | $145.57 | 0.01% | 0.60% | 3.43%
+ | 732 | InfinexINXBuy | $0.01025 | 1.61% | 4.87% | 19.14%
+ | 733 | EitherwayEITHERBuy | $0.2047 | 0.68% | 13.95% | 7.76%
+ | 734 | DODODODOBuy | $0.02040 | 0.94% | 7.72% | 10.71%
+ | 735 | zkPassZKPBuy | $0.07415 | 1.30% | 0.59% | 3.74%
+ | 736 | DegenDEGENBuy | $0.0009428 | 0.79% | 0.04% | 29.03%
+ | 737 | Quai NetworkQUAIBuy | $0.02573 | 1.40% | 4.90% | 8.31%
+ | 738 | Bitgo Tokenised Stock (xStock)BTGOxBuy | $8.04 | 0.00% | 2.66% | 34.85%
+ | 739 | KatanaKATBuy | $0.008558 | 0.99% | 5.39% | 5.48%
+ | 740 | OKZOOAIOTBuy | $0.06832 | 1.70% | 1.79% | 23.77%
+ | 741 | OrderlyORDERBuy | $0.05338 | 0.36% | 2.41% | 5.73%
+ | 742 | BoundlessZKCBuy | $0.06868 | 0.82% | 1.68% | 10.77%
+ | 743 | Celer NetworkCELRBuy | $0.002553 | 0.21% | 1.79% | 11.29%
+ | 744 | MAX Exchange TokenMAXBuy | $0.2972 | 0.18% | 0.29% | 6.96%
+ | 745 | Global Commercial BusinessGCBBuy | $0.01650 | 0.00% | 0.47% | 1.82%
+ | 746 | Hippo ProtocolHPBuy | $0.01451 | 0.01% | 2.20% | 9.19%
+ | 747 | QANplatformQANXBuy | $0.01094 | 0.14% | 1.39% | 8.82%
+ | 748 | Ridges AISN62Buy | $4.46 | 0.35% | 4.91% | 19.43%
+ | 749 | INFINITINBuy | $0.05984 | 0.43% | 2.76% | 5.36%
+ | 750 | PromPROMBuy | $1.06 | 0.31% | 7.96% | 38.32%
+ | 751 | Coin98C98Buy | $0.01938 | 0.22% | 2.63% | 10.24%
+ | 752 | iShares 20+ Year Treasury Bond Tokenized ETF (Ondo)TLTonBuy | $86.37 | 0.21% | 0.96% | 1.10%
+ | 753 | TaikoTAIKOBuy | $0.1061 | 0.37% | 0.18% | 10.21%
+ | 754 | Osaka ProtocolOSAKBuy | $0.072575 | 0.04% | 0.04% | 14.08%
+ | 755 | Public Masterpiece TokenPMTBuy | $0.1076 | 0.03% | 0.05% | 0.39%
+ | 756 | WINkLinkWINBuy | $0.00001930 | 0.11% | 1.11% | 8.40%
+ | 757 | TensorTNSRBuy | $0.03924 | 0.02% | 4.21% | 7.40%
+ | 758 | CalderaERABuy | $0.1263 | 0.35% | 1.41% | 9.76%
+ | 759 | OpenEdenEDENBuy | $0.1018 | 18.67% | 33.85% | 160.14%
+ | 760 | Hana NetworkHANABuy | $0.03280 | 0.58% | 10.26% | 10.18%
+ | 761 | FluentBLENDBuy | $0.09357 | 0.48% | 2.33% | 17.71%
+ | 762 | KernelDAOKERNELBuy | $0.06532 | 0.08% | 1.69% | 5.36%
+ | 763 | Chevron tokenized stock (xStock)CVXXBuy | $195.93 | 0.00% | 1.85% | 5.15%
+ | 764 | MetaMUIMMUIBuy | $0.03897 | 0.00% | 0.32% | 1.94%
+ | 765 | AuroraAURORABuy | $0.02628 | 0.23% | 0.59% | 5.70%
+ | 766 | Orochi NetworkONBuy | $0.1284 | 0.82% | 5.29% | 10.71%
+ | 767 | COINDEPOCOINDEPOBuy | $0.07403 | 0.07% | 0.23% | 0.98%
+ | 768 | SaucerSwapSAUCEBuy | $0.02035 | 0.23% | 0.53% | 3.48%
+ | 769 | AdsharesADSBuy | $0.4733 | 0.13% | 0.24% | 20.73%
+ | 770 | Mind NetworkFHEBuy | $0.02747 | 1.21% | 1.81% | 1.45%
+ | 771 | AOAOBuy | $2.76 | 0.41% | 0.45% | 0.38%
+ | 772 | ElectroneumETNBuy | $0.001013 | 0.53% | 0.58% | 0.13%
+ | 773 | Goatseus MaximusGOATBuy | $0.01822 | 0.29% | 2.07% | 9.87%
+ | 774 | AcurastACUBuy | $0.08430 | 0.09% | 1.29% | 18.11%
+ | 775 | BraintrustBTRSTBuy | $0.07503 | 0.68% | 7.31% | 32.09%
+ | 776 | HarryPotterObamaSonic10Inu (ERC-20)BITCOINBuy | $0.01801 | 0.47% | 3.56% | 6.02%
+ | 777 | AVA (Travala)AVABuy | $0.2456 | 0.23% | 6.18% | 8.69%
+ | 778 | ApertumAPTMBuy | $0.1901 | 0.25% | 1.25% | 9.78%
+ | 779 | HumidifiWETBuy | $0.07833 | 0.09% | 0.11% | 13.33%
+ | 780 | 哈基米哈基米Buy | $0.01794 | 1.22% | 0.05% | 54.75%
+ | 781 | NYMNYMBuy | $0.02151 | 0.25% | 1.18% | 26.01%
+ | 782 | ARPAARPABuy | $0.01178 | 0.75% | 0.86% | 4.52%
+ | 783 | RadworksRADBuy | $0.3024 | 0.73% | 0.70% | 0.68%
+ | 784 | MovieBlocMBLBuy | $0.0009144 | 0.13% | 0.71% | 5.96%
+ | 785 | Fulcrom FinanceFULBuy | $0.001062 | 0.28% | 1.81% | 5.53%
+ | 786 | FiroFIROBuy | $0.9446 | 1.00% | 0.90% | 21.24%
+ | 787 | JOEJOEBuy | $0.04351 | 0.61% | 1.49% | 8.29%
+ | 788 | BasedBASEDBuy | $0.07469 | 0.64% | 5.81% | 13.57%
+ | 789 | Coca-Cola tokenized stock (xStock)KOXBuy | $82.79 | 0.33% | 0.40% | 2.82%
+ | 790 | CheckmateCHECKBuy | $0.04319 | 0.31% | 0.50% | 3.41%
+ | 791 | DriftDRIFTBuy | $0.02850 | 0.15% | 0.85% | 15.01%
+ | 792 | WayfinderPROMPTBuy | $0.03844 | 0.49% | 21.07% | 11.02%
+ | 793 | Vine CoinVINEBuy | $0.01744 | 0.20% | 1.30% | 3.32%
+ | 794 | AbeyABEYBuy | $0.01669 | 0.07% | 1.56% | 3.45%
+ | 795 | Walmart tokenized stock (xStock)WMTXBuy | $130.44 | 0.22% | 0.94% | 5.63%
+ | 796 | Bertram The PomeranianBERTBuy | $0.01767 | 0.58% | 0.08% | 10.17%
+ | 797 | AlloraALLOBuy | $0.08505 | 0.15% | 0.38% | 4.42%
+ | 798 | HighstreetHIGHBuy | $0.1856 | 0.82% | 3.04% | 12.50%
+ | 799 | Power ProtocolPOWERBuy | $0.07981 | 0.72% | 0.19% | 0.56%
+ | 800 | CoinEx TokenCETBuy | $0.02362 | 0.25% | 1.70% | 11.91%
+ | 801 | EnsoENSOBuy | $0.8131 | 0.08% | 1.57% | 8.06%
+ | 802 | MetadiumMETABuy | $0.009630 | 0.75% | 0.05% | 1.13%
+ | 803 | Santos FC Fan TokenSANTOSBuy | $1.03 | 0.23% | 1.01% | 9.18%
+ | 804 | VenomVENOMBuy | $0.01676 | 0.13% | 0.17% | 9.26%
+ | 805 | iShares Core MSCI EAFE Tokenized ETF (Ondo)IEFAonBuy | $97.65 | 0.23% | 0.84% | 0.45%
+ | 806 | InitiaINITBuy | $0.08411 | 0.90% | 0.64% | 14.26%
+ | 807 | Ark of PandaAOPBuy | $0.03835 | 0.17% | 4.37% | 26.86%
+ | 808 | YoungYNGBuy | $0.6034 | 0.00% | 0.83% | 6.24%
+ | 809 | DeBoxBOXBuy | $0.03204 | 0.06% | 5.66% | 16.51%
+ | 810 | Nexa (nexaagent.xyz)NXABuy | $1.62 | 0.07% | 1.00% | 18.70%
+ | 811 | Vanguard tokenized ETF (xStock)VTIXBuy | $363.88 | 0.00% | 1.06% | 0.35%
+ | 812 | Zest ProtocolZESTBuy | $0.1111 | 12.80% | 9.78% | 48.68%
+ | 813 | Space and TimeSXTBuy | $0.01159 | 0.90% | 0.17% | 18.62%
+ | 814 | Palantir tokenized stock (xStock)PLTRXBuy | $135.81 | 0.07% | 1.47% | 4.41%
+ | 815 | GeorgePlaysClashRoyaleCLASHBuy | $0.01613 | 2.08% | 8.24% | 11.52%
+ | 816 | Microsoft Tokenized Stock (Ondo)MSFTonBuy | $418.01 | 0.22% | 0.50% | 2.60%
+ | 817 | Newton ProtocolNEWTBuy | $0.07493 | 1.33% | 4.11% | 1.99%
+ | 818 | USDBUSDBBuy | $0.9958 | 0.34% | 0.08% | 0.62%
+ | 819 | DORADORABuy | $0.01614 | 0.11% | 0.61% | 0.85%
+ | 820 | AraracoinARARABuy | $0.0004370 | 0.06% | 0.14% | 0.97%
+ | 821 | ResearchCoinRSCBuy | $0.1219 | 0.03% | 0.87% | 14.64%
+ | 822 | STBLSTBLBuy | $0.03160 | 0.04% | 3.05% | 11.44%
+ | 823 | Folks FinanceFOLKSBuy | $1.29 | 0.46% | 0.60% | 10.56%
+ | 824 | SentismAISENTISBuy | $0.07642 | 0.11% | 1.12% | 4.29%
+ | 825 | MoonbeamGLMRBuy | $0.01436 | 0.15% | 1.03% | 12.80%
+ | 826 | AvailAVAILBuy | $0.004110 | 2.07% | 2.86% | 3.05%
+ | 827 | Robinhood tokenized stock (xStock)HOODXBuy | $75.64 | 0.29% | 1.35% | 2.22%
+ | 828 | DelysiumAGIBuy | $0.007223 | 0.45% | 2.90% | 23.24%
+ | 829 | Banana GunBANANABuy | $3.91 | 0.28% | 3.74% | 3.65%
+ | 830 | Pfizer tokenized stock (xStock)PFEXBuy | $25.70 | 0.00% | 0.70% | 0.08%
+ | 831 | StakeStoneSTOBuy | $0.06956 | 0.21% | 0.18% | 11.70%
+ | 832 | SolendSLNDBuy | $0.1566 | 0.25% | 6.34% | 23.91%
+ | 833 | Paris Saint-Germain Fan TokenPSGBuy | $0.9988 | 0.58% | 1.71% | 5.81%
+ | 834 | SophonSOPHBuy | $0.007720 | 0.09% | 1.89% | 13.73%
+ | 835 | TestTSTBuy | $0.01632 | 0.37% | 4.20% | 17.96%
+ | 836 | AITECH Cloud NetworkACNBuy | $0.008590 | 0.46% | 4.67% | 24.29%
+ | 837 | HeyElsaELSABuy | $0.06690 | 0.58% | 2.95% | 4.98%
+ | 838 | PepsiCo tokenized stock (xStock)PEPXBuy | $150.64 | 0.05% | 0.05% | 0.12%
+ | 839 | XSGDXSGDBuy | $0.7824 | 0.02% | 0.05% | 0.51%
+ | 840 | Exxon Mobil tokenized stock (xStock)XOMXBuy | $158.77 | 0.16% | 1.49% | 4.64%
+ | 841 | LimitlessLMTSBuy | $0.1152 | 1.20% | 5.24% | 20.35%
+ | 842 | KONETKONETBuy | $0.03383 | 1.10% | 0.35% | 1.36%
+ | 843 | SanDisk Tokenized Stock (Ondo)SNDKonBuy | $1,389.36 | 1.44% | 0.94% | 3.43%
+ | 844 | Hermez NetworkHEZBuy | $3.21 | 0.16% | 0.47% | 0.73%
+ | 845 | Gods UnchainedGODSBuy | $0.03509 | 0.93% | 3.37% | 4.65%
+ | 846 | UchainUCNBuy | $301.12 | 4.37% | 4.35% | 14.11%
+ | 847 | AuraAURABuy | $0.01560 | 3.28% | 1.01% | 42.00%
+ | 848 | RecallRECALLBuy | $0.05803 | 1.10% | 4.61% | 2.59%
+ | 849 | OG Fan TokenOGBuy | $3.21 | 0.06% | 0.35% | 3.76%
+ | 850 | Sleepless AIAIBuy | $0.02761 | 0.16% | 4.48% | 20.21%
+ | 851 | RollXROLLBuy | $0.09553 | 4.04% | 12.50% | 272.28%
+ | 852 | RadixXRDBuy | $0.001101 | 0.00% | 4.21% | 10.93%
+ | 853 | USDMUSDMBuy | $1.00 | 0.00% | 0.10% | 0.64%
+ | 854 | DecimalDELBuy | $0.001320 | 0.07% | 1.07% | 0.09%
+ | 855 | Origin ProtocolOGNBuy | $0.02207 | 0.36% | 2.13% | 6.85%
+ | 856 | Titan's TapTITBuy | $0.0004761 | 0.01% | 1.32% | 5.80%
+ | 857 | MicroStrategy Tokenized Stock (Ondo)MSTRonBuy | $167.45 | 0.07% | 0.98% | 6.84%
+ | 858 | Lucidum CoinLUCICBuy | $0.08873 | 0.01% | 1.24% | 7.60%
+ | 859 | AbbVie tokenized stock (xStock)ABBVXBuy | $215.20 | 0.44% | 0.95% | 3.57%
+ | 860 | AriaAIARIABuy | $0.04654 | 0.37% | 0.54% | 17.69%
+ | 861 | AstraZeneca tokenized stock (xStock)AZNXBuy | $106.04 | 0.22% | 0.34% | 1.65%
+ | 862 | SmarDexSDEXBuy | $0.001475 | 0.04% | 0.14% | 8.77%
+ | 863 | TARS AITAIBuy | $0.01617 | 1.70% | 1.18% | 12.39%
+ | 864 | DIAMDIAMBuy | $0.007266 | 0.20% | 0.90% | 1.99%
+ | 865 | OPEN tokenized stock (xStock)OPENXBuy | $4.33 | 0.00% | 3.34% | 7.08%
+ | 866 | DolomiteDOLOBuy | $0.03250 | 0.42% | 2.21% | 5.80%
+ | 867 | QIE BlockchainQIEBuy | $0.1694 | 0.00% | 0.80% | 3.02%
+ | 868 | OWBOWBBuy | $0.03135 | 0.23% | 1.25% | 5.14%
+ | 869 | LumiaLUMIABuy | $0.1011 | 2.02% | 4.54% | 15.05%
+ | 870 | iShares Core US Aggregate Bond Tokenized ETF (Ondo)AGGonBuy | $100.58 | 0.12% | 0.37% | 0.63%
+ | 871 | Purple BitcoinPBTCBuy | $0.7330 | 0.13% | 7.89% | 35.27%
+ | 872 | PolySwarmNCTBuy | $0.007491 | 0.90% | 1.55% | 2.81%
+ | 873 | CZ's DogBROCCOLIBuy | $0.01456 | 0.13% | 2.12% | 7.84%
+ | 874 | FirmaChainFCTBuy | $0.01195 | 0.34% | 0.04% | 5.56%
+ | 875 | Just a chill guyCHILLGUYBuy | $0.01407 | 0.19% | 1.16% | 5.99%
+ | 876 | Echelon PrimePRIMEBuy | $0.3922 | 0.13% | 2.11% | 5.27%
+ | 877 | SwarmsSWARMSBuy | $0.01403 | 0.17% | 12.01% | 17.16%
+ | 878 | Mey NetworkMEYBuy | $0.04934 | 0.02% | 5.87% | 13.02%
+ | 879 | iShares Gold Trust Tokenized ETF (Ondo)IAUonBuy | $85.33 | 0.02% | 0.70% | 3.18%
+ | 880 | Simon's CatCATBuy | $0.051850 | 0.81% | 2.79% | 10.83%
+ | 881 | Honeywell tokenized stock (xStock)HONXBuy | $221.64 | 0.03% | 0.71% | 0.15%
+ | 882 | MubarakMUBARAKBuy | $0.01391 | 0.03% | 1.92% | 11.68%
+ | 883 | Velodrome FinanceVELOBuy | $0.01521 | 1.06% | 1.90% | 10.61%
+ | 884 | StablR EuroEURRBuy | $1.15 | 0.11% | 0.21% | 0.84%
+ | 885 | HivemapperHONEYBuy | $0.002356 | 7.54% | 18.36% | 2.61%
+ | 886 | Artificial Liquid IntelligenceALIBuy | $0.001501 | 0.08% | 2.95% | 2.74%
+ | 887 | TalusUSBuy | $0.006197 | 1.40% | 17.45% | 23.23%
+ | 888 | Torch of LibertyLIBERTYBuy | $0.01338 | 0.39% | 8.92% | 19.19%
+ | 889 | NamecoinNMCBuy | $0.9089 | 0.06% | 0.25% | 1.37%
+ | 890 | Alpha Quark TokenAQTBuy | $0.4985 | 0.18% | 3.32% | 8.34%
+ | 891 | DymensionDYMBuy | $0.02521 | 1.12% | 6.27% | 1.99%
+ | 892 | SuperRareRAREBuy | $0.01609 | 0.39% | 2.36% | 7.80%
+ | 893 | GYENGYENBuy | $0.006307 | 0.00% | 14.88% | 27.70%
+ | 894 | BOB (Build on Bitcoin)BOBBuy | $0.005928 | 0.35% | 2.65% | 1.03%
+ | 895 | Cookie DAOCOOKIEBuy | $0.01738 | 0.02% | 1.72% | 2.38%
+ | 896 | StaderSDBuy | $0.1853 | 7.07% | 11.62% | 6.71%
+ | 897 | MyNeighborAliceALICEBuy | $0.1305 | 0.13% | 0.68% | 6.47%
+ | 898 | Maverick ProtocolMAVBuy | $0.01394 | 0.72% | 2.18% | 10.98%
+ | 899 | Apple Tokenized Stock (Ondo)AAPLonBuy | $300.32 | 0.20% | 0.77% | 0.28%
+ | 900 | USD CoinVertibleUSDCVBuy | $0.9993 | 0.02% | 0.02% | 0.01%
+ | 901 | Bone ShibaSwapBONEBuy | $0.05592 | 0.12% | 0.07% | 4.88%
+ | 902 | SquidGrowSQGROWBuy | $0.01279 | 0.03% | 1.29% | 10.54%
+ | 903 | AlchemixALCXBuy | $5.06 | 0.07% | 0.56% | 4.68%
+ | 904 | SideShift TokenXAIBuy | $0.08751 | 0.05% | 1.07% | 0.79%
+ | 905 | SUPRASUPRABuy | $0.0004414 | 0.01% | 8.48% | 6.22%
+ | 906 | AppLovin tokenized stock (xStock)APPXBuy | $475.95 | 1.68% | 1.49% | 4.11%
+ | 907 | MyShellSHELLBuy | $0.03353 | 0.13% | 0.91% | 13.34%
+ | 908 | PepecoinPEPBuy | $0.0001224 | 2.52% | 0.86% | 3.55%
+ | 909 | VultisigVULTBuy | $0.1933 | 0.85% | 1.44% | 9.52%
+ | 910 | Realio NetworkRIOBuy | $0.08577 | 0.82% | 0.19% | 21.92%
+ | 911 | YieldBasisYBBuy | $0.1059 | 0.59% | 2.15% | 9.46%
+ | 912 | Boba NetworkBOBABuy | $0.02526 | 0.16% | 0.32% | 4.27%
+ | 913 | MetaplexMPLXBuy | $0.02399 | 0.06% | 0.47% | 5.49%
+ | 914 | Act I : The AI ProphecyACTBuy | $0.01305 | 0.10% | 0.80% | 15.28%
+ | 915 | Wilder WorldWILDBuy | $0.02468 | 0.72% | 1.22% | 16.30%
+ | 916 | MWX TokenMWXTBuy | $0.07353 | 0.02% | 0.42% | 5.50%
+ | 917 | Hunt TownHUNTBuy | $0.09748 | 0.92% | 0.09% | 6.26%
+ | 918 | Layer3L3Buy | $0.01046 | 0.86% | 1.99% | 4.73%
+ | 919 | GoldfinchGFIBuy | $0.1403 | 0.99% | 4.87% | 20.85%
+ | 920 | AlltoscanATSBuy | $0.1629 | 0.20% | 2.29% | 118.66%
+ | 921 | THENATHEBuy | $0.09257 | 0.36% | 1.11% | 10.86%
+ | 922 | International Business Machines tokenized stock (xStock)IBMXBuy | $226.98 | 0.00% | 0.04% | 6.12%
+ | 923 | iShares Core S&P Total US Stock Market Tokenized ETF (Ondo)ITOTonBuy | $160.95 | 0.21% | 0.16% | 0.64%
+ | 924 | MarlinPONDBuy | $0.001472 | 0.01% | 2.53% | 16.78%
+ | 925 | ShibaBitcoinSBBTCBuy | $103.90 | 0.00% | 0.00% | 0.00%
+ | 926 | Vanar ChainVANRYBuy | $0.005079 | 0.15% | 0.11% | 9.99%
+ | 927 | Alien WorldsTLMBuy | $0.001782 | 0.01% | 0.61% | 8.31%
+ | 928 | Oracle Tokenized Stock (Ondo)ORCLonBuy | $185.20 | 0.34% | 0.67% | 2.57%
+ | 929 | Argentine Football Association Fan TokenARGBuy | $0.6550 | 1.22% | 6.27% | 9.92%
+ | 930 | IXSIXSBuy | $0.06679 | 0.92% | 0.47% | 18.00%
+ | 931 | DefigramDFGBuy | $1.20 | 0.01% | 0.01% | 0.05%
+ | 932 | IntuitionTRUSTBuy | $0.06672 | 0.25% | 0.83% | 5.36%
+ | 933 | WanchainWANBuy | $0.06011 | 0.04% | 1.13% | 0.35%
+ | 934 | Unicorn Fart DustUFDBuy | $0.01195 | 1.59% | 1.16% | 10.87%
+ | 935 | Redbelly NetworkRBNTBuy | $0.004678 | 0.18% | 0.60% | 27.97%
+ | 936 | BluwhaleBLUAIBuy | $0.009717 | 0.85% | 3.33% | 24.69%
+ | 937 | GRIFFAINGRIFFAINBuy | $0.01186 | 0.59% | 7.66% | 1.34%
+ | 938 | FusionistACEBuy | $0.1200 | 0.31% | 2.25% | 7.23%
+ | 939 | Vulcan Forged (PYR)PYRBuy | $0.2620 | 0.13% | 0.61% | 7.06%
+ | 940 | Bitcoin DiamondBCDBuy | $0.06321 | 0.00% | 0.00% | 1.62%
+ | 941 | Moss CoinMOCBuy | $0.02627 | 0.00% | 1.20% | 4.54%
+ | 942 | Ninja Squad TokenNSTBuy | $1.36 | 0.07% | 0.20% | 4.14%
+ | 943 | SWEATSWEATBuy | $0.001365 | 15.32% | 7.60% | 17.45%
+ | 944 | Worldwide USDWUSDBuy | $0.9979 | 0.03% | 0.03% | 0.02%
+ | 945 | EeseeESEBuy | $0.008869 | 0.82% | 0.58% | 11.94%
+ | 946 | Gleec CoinGLEECBuy | $0.06337 | 0.35% | 12.30% | 21.50%
+ | 947 | Haedal ProtocolHAEDALBuy | $0.02910 | 0.20% | 0.47% | 15.71%
+ | 948 | ThunderCoreTTBuy | $0.0008429 | 0.10% | 0.19% | 6.94%
+ | 949 | PufferPUFFERBuy | $0.02480 | 0.33% | 0.48% | 13.74%
+ | 950 | FIGHTFIGHTBuy | $0.005556 | 2.21% | 18.00% | 33.33%
+ | 951 | BENQIQIBuy | $0.001579 | 3.22% | 1.25% | 12.44%
+ | 952 | FAR LabsFARBuy | $0.002337 | 0.24% | 3.04% | 10.09%
+ | 953 | iShares TIPS Bond Tokenized ETF (Ondo)TIPonBuy | $112.05 | 0.35% | 0.05% | 1.08%
+ | 954 | Gains NetworkGNSBuy | $0.4704 | 0.09% | 2.73% | 18.10%
+ | 955 | ResolvRESOLVBuy | $0.02913 | 0.07% | 0.06% | 11.59%
+ | 956 | HashflowHFTBuy | $0.01385 | 0.23% | 0.45% | 10.16%
+ | 957 | Gamestop tokenized stock (xStock)GMEXBuy | $22.41 | 0.01% | 1.25% | 0.29%
+ | 958 | SynapseSYNBuy | $0.05221 | 0.76% | 4.31% | 5.03%
+ | 959 | HegicHEGICBuy | $0.01585 | 0.09% | 2.10% | 4.29%
+ | 960 | Amber tokenized stock (xStock)AMBRXBuy | $1.93 | 0.00% | 9.03% | 3.99%
+ | 961 | AugurREPBuy | $1.00 | 0.13% | 1.32% | 0.10%
+ | 962 | NetXNETXBuy | $0.4880 | 0.16% | 0.79% | 1.45%
+ | 963 | Abbott tokenized stock (xStock)ABTXBuy | $86.69 | 0.01% | 0.44% | 1.54%
+ | 964 | AMD Tokenized Stock (Ondo)AMDonBuy | $444.22 | 0.47% | 6.21% | 0.79%
+ | 965 | ElastosELABuy | $0.4722 | 1.05% | 6.80% | 1.69%
+ | 966 | Coq InuCOQBuy | $0.061567 | 0.07% | 6.78% | 2.69%
+ | 967 | iShares MSCI EAFE Tokenized ETF (Ondo)EFAonBuy | $104.49 | 0.03% | 1.08% | 0.22%
+ | 968 | MARBLEXMBXBuy | $0.03910 | 0.24% | 0.15% | 7.74%
+ | 969 | Everlyn AILYNBuy | $0.04238 | 1.91% | 0.80% | 20.20%
+ | 970 | RAMPRAMPBuy | $0.02267 | 0.05% | 15.07% | 5.11%
+ | 971 | DeAgentAIAIABuy | $0.05728 | 1.29% | 8.46% | 12.98%
+ | 972 | AhaTokenAHTBuy | $0.001480 | 0.06% | 0.53% | 5.76%
+ | 973 | ANyONe ProtocolANYONEBuy | $0.1098 | 4.26% | 4.25% | 10.41%
+ | 974 | Sport.FunFUNBuy | $0.06025 | 3.45% | 1.75% | 4.72%
+ | 975 | Agoras: Tau NetAGRSBuy | $0.3587 | 0.45% | 0.83% | 15.45%
+ | 976 | Assemble AIASMBuy | $0.007067 | 0.09% | 1.66% | 3.83%
+ | 977 | FortaFORTBuy | $0.01668 | 0.74% | 4.72% | 6.61%
+ | 978 | CONXXPLABuy | $0.01123 | 0.46% | 0.94% | 5.96%
+ | 979 | OpenVPPOVPPBuy | $0.01302 | 0.13% | 15.12% | 12.37%
+ | 980 | 44Buy | $0.01046 | 0.40% | 2.57% | 5.48%
+ | 981 | EllipsisEPSBuy | $0.01446 | 0.00% | 0.41% | 4.29%
+ | 982 | Epic ChainEPICBuy | $0.3113 | 0.23% | 3.60% | 1.60%
+ | 983 | XIONXIONBuy | $0.1473 | 0.69% | 1.55% | 0.51%
+ | 984 | Inverse FinanceINVBuy | $14.21 | 1.00% | 0.41% | 4.66%
+ | 985 | Helium MobileMOBILEBuy | $0.0001142 | 0.08% | 0.59% | 6.61%
+ | 986 | PhoenixPHNIXBuy | $0.00001930 | 0.02% | 6.48% | 9.29%
+ | 987 | Verified EmeraldsVEREMBuy | $4.05 | 1.44% | 10.31% | 32.58%
+ | 988 | FelysyumFELYBuy | $0.2314 | 0.04% | 1.59% | 4.55%
+ | 989 | DAR Open NetworkDBuy | $0.01360 | 0.10% | 2.87% | 0.83%
+ | 990 | TownsTOWNSBuy | $0.003359 | 1.44% | 2.15% | 1.97%
+ | 991 | BubblemapsBMTBuy | $0.01526 | 0.06% | 0.02% | 12.95%
+ | 992 | KomodoKMDBuy | $0.07402 | 0.00% | 1.47% | 3147.57%
+ | 993 | heyAuraADXBuy | $0.06785 | 0.28% | 1.32% | 11.39%
+ | 994 | AukiAUKIBuy | $0.007980 | 3.01% | 0.50% | 0.01%
+ | 995 | saffron.financeSFIBuy | $109.58 | 0.06% | 0.57% | 0.99%
+ | 996 | Resistance DogREDOBuy | $0.1000 | 2.45% | 2.79% | 4.80%
+ | 997 | TG CasinoTGCBuy | $0.1294 | 1.94% | 2.76% | 0.65%
+ | 998 | BlessBLESSBuy | $0.005138 | 0.73% | 2.61% | 10.70%
+ | 999 | ChainbountyBOUNTYBuy | $0.01917 | 1.03% | 1.00% | 10.93%
+ | 1000 | BalancerBALBuy | $0.1423 | 0.21% | 0.92% | 6.30%
